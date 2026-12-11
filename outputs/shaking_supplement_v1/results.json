@@ -1,0 +1,29 @@
+{
+  "status": "Exploratory development-only supplement; not independent validation",
+  "train_cells": 4295,
+  "validation_cells": 825,
+  "validation_prevalence": 0.37212121212121213,
+  "comparisons": {
+    "terrain_shaking": {
+      "mean_seed_validation_AP": 0.6814914147770761,
+      "ensemble_validation_AP": 0.6807868322613073,
+      "ensemble_validation_ROC_AUC": 0.7838278017431112,
+      "seed_validation_AP_std": 0.006951226788536392
+    },
+    "terrain_availability_shaking": {
+      "mean_seed_validation_AP": 0.7782098285933157,
+      "ensemble_validation_AP": 0.7794775739436745,
+      "ensemble_validation_ROC_AUC": 0.863670091683121,
+      "seed_validation_AP_std": 0.005526142071165351
+    },
+    "terrain_insar_shaking": {
+      "mean_seed_validation_AP": 0.8297526358142138,
+      "ensemble_validation_AP": 0.8301374222932475,
+      "ensemble_validation_ROC_AUC": 0.8879302755524255,
+      "seed_validation_AP_std": 0.0008533756043386386
+    }
+  },
+  "test_evaluated": false,
+  "primary_selection_changed": false,
+  "interpretation": "Same-event validation has already informed earlier development; these are exploratory associations, not fresh confirmatory estimates"
+}

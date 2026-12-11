@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "context_cells": 6473,
+  "context_fields": 6,
+  "heldout_road_segments": 1007,
+  "source_hashes_verified": true,
+  "scores_match_locked_predictions": true,
+  "segment_geometry_and_lengths_verified": true,
+  "primary_models_retrained": false,
+  "road_damage_validation": false,
+  "development_only_supplement_models_verified": 9,
+  "remaining_limits": [
+    "Road archive is January 2018, not immediately pre-event.",
+    "Radar CRS and exact-zero semantics remain assumptions.",
+    "Cross-event protocol has not been executed."
+  ]
+}

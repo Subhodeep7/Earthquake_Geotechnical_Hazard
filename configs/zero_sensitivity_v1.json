@@ -1,0 +1,11 @@
+{
+  "status": "Exploratory development-only assumption sensitivity",
+  "baseline": "Original exact-zero-as-missing policy, locked RF terrain_insar runs",
+  "alternative": "Every finite native value including exact zero is valid; only native NaN/Inf and out-of-footprint pixels are missing",
+  "partition_policy": "Recompute alternative features only for original train and validation cells; no original test inference",
+  "models": "Same fixed Random Forest settings and seeds 2026, 2027, 2028",
+  "feature_group": "Original 42-feature terrain_insar schema",
+  "report": ["mean_seed_validation_AP", "ensemble_validation_AP", "validation_ROC_AUC", "paired_validation_score_changes", "mask_fraction_changes"],
+  "not_allowed": ["Choosing a data convention by validation performance", "Changing primary model or threshold", "Interpreting this as provider confirmation"],
+  "interpretation": "A stress test of an unresolved encoding assumption, not a new independent validation. Including zero-filled masked regions as valid may be physically wrong."
+}

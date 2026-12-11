@@ -1,0 +1,76 @@
+{
+  "source_page": "https://research-opendata.gsi.go.jp/tech_data/2025-006-S/download-e.html",
+  "units": "cm per provider page",
+  "observed_InSAR_products": [
+    {
+      "url": "https://research-opendata.gsi.go.jp/tech_data/2025-006-S/data/sar/insar/p028.insar_unwrap.tif",
+      "crs": "None",
+      "bounds": [
+        130.12375000000003,
+        31.839000000000006,
+        131.59825,
+        33.9582
+      ],
+      "width": 2949,
+      "height": 5298,
+      "nodata": "nan",
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS/CF-1.0",
+        "NC_GLOBAL#GMT_version": "4.5.12 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd_v4 -R130.124000000000024/131.598000000000013/31.839200000000005/33.957999999999998 -I2949+/5298+ inpf.pha -GoutF.grd -ZTLf",
+        "NC_GLOBAL#title": "outF.grd",
+        "x#actual_range": "{130.124,131.598}",
+        "x#long_name": "x",
+        "y#actual_range": "{31.83920000000001,33.958}",
+        "y#long_name": "y",
+        "z#_FillValue": "-nan",
+        "z#actual_range": "{-56.48988342285156,214.9518127441406}",
+        "z#long_name": "z"
+      },
+      "resolution": [
+        0.0004999999999999964,
+        0.0003999999999999987
+      ]
+    },
+    {
+      "url": "https://research-opendata.gsi.go.jp/tech_data/2025-006-S/data/sar/insar/p126.insar_unwrap.tif",
+      "crs": "None",
+      "bounds": [
+        130.12375000000003,
+        31.839000000000006,
+        131.59825,
+        33.9582
+      ],
+      "width": 2949,
+      "height": 5298,
+      "nodata": "nan",
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS/CF-1.0",
+        "NC_GLOBAL#GMT_version": "4.5.12 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd_v4 -R130.124000000000024/131.598000000000013/31.839200000000005/33.957999999999998 -I2949+/5298+ inpf.pha -GoutF.grd -ZTLf",
+        "NC_GLOBAL#title": "outF.grd",
+        "x#actual_range": "{130.124,131.598}",
+        "x#long_name": "x",
+        "y#actual_range": "{31.83920000000001,33.958}",
+        "y#long_name": "y",
+        "z#_FillValue": "-nan",
+        "z#actual_range": "{-40.07927322387695,150.0778045654297}",
+        "z#long_name": "z"
+      },
+      "resolution": [
+        0.0004999999999999964,
+        0.0003999999999999987
+      ]
+    }
+  ],
+  "uncertainty_available": "Provider lists p028.insar_unwrap.std.tif and p126.insar_unwrap.std.tif",
+  "paper": "https://doi.org/10.1093/gji/ggae435",
+  "status": "Metadata reconnaissance only; no inventory downloaded, no model inference, no external performance result",
+  "protocol_gate_CRS_documented_in_TIFF": false,
+  "still_required": [
+    "Acquisition dates and missing-data semantics",
+    "Independent label provenance and overlap",
+    "Pre-event land cover and terrain temporal audit",
+    "Cross-event development lock before test"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "source": "C:\\Users\\mitra\\Downloads\\Microsoft+Word+Proceedings+Templates\\splnproc2510.docm",
+  "sha256": "257ec3d1c458f8b8c7438edb35ff3ace39d62bece9aad3009f272782902005bb",
+  "removed_macro_parts": [
+    "customUI/_rels/customUI14.xml.rels",
+    "customUI/customUI14.xml",
+    "customUI/images/FigCaption0.ICO",
+    "customUI/images/HeaderFooter0.ICO",
+    "customUI/images/InsertImage0.ICO",
+    "customUI/images/ORCID0.ICO",
+    "customUI/images/RedoStyles0.ICO",
+    "customUI/images/TabCaption0.ICO",
+    "customUI/images/abstract0.ICO",
+    "customUI/images/addspace0.ICO",
+    "customUI/images/arrowleft0.ICO",
+    "customUI/images/arrowright0.ICO",
+    "customUI/images/bulletitem0.ICO",
+    "customUI/images/dashitem0.ICO",
+    "customUI/images/eqnumber0.ICO",
+    "customUI/images/equation0.ICO",
+    "customUI/images/expand00.ICO",
+    "customUI/images/normal3200.ICO",
+    "customUI/images/normalspace00.ICO",
+    "customUI/images/numitem0.ICO",
+    "customUI/images/papertitle.png",
+    "customUI/images/removespace0.ICO",
+    "customUI/images/squeeze00.ICO",
+    "customUI/images/subtitle.png",
+    "customUI/images/togglenumbering0.ICO",
+    "word/_rels/vbaProject.bin.rels",
+    "word/vbaData.xml",
+    "word/vbaProject.bin"
+  ],
+  "sections": [
+    {
+      "width_mm": 210.00861111111112,
+      "height_mm": 297.0036111111111,
+      "top_mm": 51.99944444444444,
+      "bottom_mm": 51.99944444444444,
+      "left_mm": 43.99138888888889,
+      "right_mm": 43.99138888888889
+    }
+  ],
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "papertitle",
+      "text": "Contribution Title"
+    },
+    {
+      "index": 1,
+      "style": "author",
+      "text": "First Author1[0000-1111-2222-3333] and Second Author2[1111-2222-3333-4444]"
+    },
+    {
+      "index": 2,
+      "style": "address",
+      "text": "1 Princeton University, Princeton NJ 08544, USA"
+    },
+    {
+      "index": 3,
+      "style": "address",
+      "text": "2 Springer Heidelberg, Tiergartenstr. 17, 69121 Heidelberg, Germany\nlncs@springer.com"
+    },
+    {
+      "index": 4,
+      "style": "abstract",
+      "text": "Abstract. The abstract should summarize the contents of the paper in short terms, i.e. 15\u2013250 words."
+    },
+    {
+      "index": 5,
+      "style": "keywords",
+      "text": "Keywords: First Keyword, Second Keyword, Third Keyword."
+    },
+    {
+      "index": 6,
+      "style": "heading1",
+      "text": "First Section"
+    },
+    {
+      "index": 7,
+      "style": "heading2",
+      "text": "A Subsection Sample"
+    },
+    {
+      "index": 8,
+      "style": "p1a",
+      "text": "Please note that the first paragraph of a section or subsection is not indented. The first paragraphs that follows a table, figure, equation etc. does not have an indent, either."
+    },
+    {
+      "index": 9,
+      "style": "Normal",
+      "text": "Subsequent paragraphs, however, are indented."
+    },
+    {
+      "index": 10,
+      "style": "heading 3",
+      "text": "Sample Heading (Third Level). Only two levels of headings should be numbered. Lower level headings remain unnumbered; they are formatted as run-in headings."
+    },
+    {
+      "index": 11,
+      "style": "heading 4",
+      "text": "Sample Heading (Forth Level). The contribution should contain no more than four levels of headings. The following Table 1 gives a summary of all heading levels."
+    },
+    {
+      "index": 12,
+      "style": "tablecaption",
+      "text": "Table 1. Table captions should be placed above the tables."
+    },
+    {
+      "index": 13,
+      "style": "Normal",
+      "text": "Displayed equations are centered and set on a separate line. "
+    },
+    {
+      "index": 14,
+      "style": "equation",
+      "text": "\tx + y = z\t(1)"
+    },
+    {
+      "index": 15,
+      "style": "p1a",
+      "text": "Please try to avoid rasterized images for line-art diagrams and schemas. Whenever possible, use vector graphics instead (see Fig. 1)."
+    },
+    {
+      "index": 16,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "style": "figurecaption",
+      "text": "Fig. 1. A figure caption is always placed below the illustration. Short captions are centered, while long ones are justified. The macro button chooses the correct format automatically."
+    },
+    {
+      "index": 18,
+      "style": "p1a",
+      "text": "For citations of references, we prefer the use of square brackets and consecutive numbers. Citations using labels or the author/year convention are also acceptable. The following bibliography provides a sample reference list with entries for journal articles [1], an LNCS chapter [2], a book [3], proceedings without editors [4], as well as a URL\u00a0[5]."
+    },
+    {
+      "index": 19,
+      "style": "acknowlegments",
+      "text": "Acknowledgments. A third level heading in 9-point font size at the end of the paper is used for general acknowledgments, for example: This study was funded by X (grant number Y)."
+    },
+    {
+      "index": 20,
+      "style": "acknowlegments",
+      "text": "Disclosure of Interests. It is now necessary to declare any competing interests or to specifically state that the authors have no competing interests. Please place the statement with a third level heading in 9-point font size beneath the (optional) acknowledgments, for example: The authors have no competing interests to declare that are relevant to the content of this article. Or: Author A has received research grants from Company W. Author B has received a speaker honorarium from Company X and owns stock in Company Y. Author C is a member of committee Z."
+    },
+    {
+      "index": 21,
+      "style": "heading1",
+      "text": "References"
+    },
+    {
+      "index": 22,
+      "style": "referenceitem",
+      "text": "Author, F.: Article title. Journal 2(5), 99\u2013110 (2016)"
+    },
+    {
+      "index": 23,
+      "style": "referenceitem",
+      "text": "Author, F., Author, S.: Title of a proceedings paper. In: Editor, F., Editor, S. (eds.) CONFERENCE\u00a02016, LNCS, vol. 9999, pp.\u00a01\u201313. Springer, Heidelberg (2016)"
+    },
+    {
+      "index": 24,
+      "style": "referenceitem",
+      "text": "Author, F., Author, S., Author, T.: Book title. 2nd edn. Publisher, Location (1999)"
+    },
+    {
+      "index": 25,
+      "style": "referenceitem",
+      "text": "Author, F.: Contribution title. In: 9th International Proceedings on Proceedings, pp. 1\u20132. Publisher, Location (2010)"
+    },
+    {
+      "index": 26,
+      "style": "referenceitem",
+      "text": "LNCS Homepage, http://www.springer.com/lncs, last accessed 2023/10/25"
+    }
+  ],
+  "styles": {
+    "Normal": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:default=\"1\" w:styleId=\"Normal\">\n  <w:name w:val=\"Normal\"/>\n  <w:qFormat/>\n  <w:rsid w:val=\"00CE7667\"/>\n  <w:pPr>\n    <w:overflowPunct w:val=\"0\"/>\n    <w:autoSpaceDE w:val=\"0\"/>\n    <w:autoSpaceDN w:val=\"0\"/>\n    <w:adjustRightInd w:val=\"0\"/>\n    <w:spacing w:after=\"0\" w:line=\"240\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"227\"/>\n    <w:jc w:val=\"both\"/>\n    <w:textAlignment w:val=\"baseline\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsia=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/>\n    <w:sz w:val=\"20\"/>\n    <w:szCs w:val=\"20\"/>\n    <w:lang w:val=\"en-US\" w:eastAsia=\"en-US\" w:bidi=\"ar-SA\"/>\n  </w:rPr>\n</w:style>\n",
+    "Default Paragraph Font": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:default=\"1\" w:styleId=\"Default Paragraph Font\">\n  <w:name w:val=\"Default Paragraph Font\"/>\n  <w:uiPriority w:val=\"1\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n</w:style>\n",
+    "Normal Table": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"table\" w:default=\"1\" w:styleId=\"Normal Table\">\n  <w:name w:val=\"Normal Table\"/>\n  <w:uiPriority w:val=\"99\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:tblPr>\n    <w:tblInd w:w=\"0\" w:type=\"dxa\"/>\n    <w:tblCellMar>\n      <w:top w:w=\"57\" w:type=\"dxa\"/>\n      <w:left w:w=\"57\" w:type=\"dxa\"/>\n      <w:bottom w:w=\"57\" w:type=\"dxa\"/>\n      <w:right w:w=\"57\" w:type=\"dxa\"/>\n    </w:tblCellMar>\n  </w:tblPr>\n</w:style>\n",
+    "No List": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:default=\"1\" w:styleId=\"No List\">\n  <w:name w:val=\"No List\"/>\n  <w:uiPriority w:val=\"99\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n</w:style>\n",
+    "abstract": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"abstract\">\n  <w:name w:val=\"abstract\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:spacing w:before=\"600\" w:after=\"360\" w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:left=\"567\" w:right=\"567\"/>\n    <w:contextualSpacing/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "address": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"address\">\n  <w:name w:val=\"address\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:spacing w:after=\"200\" w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:contextualSpacing/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "arabnumitem": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:customStyle=\"1\" w:styleId=\"arabnumitem\">\n  <w:name w:val=\"arabnumitem\"/>\n  <w:basedOn w:val=\"No List\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"5\"/>\n    </w:numPr>\n  </w:pPr>\n</w:style>\n",
+    "author": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"author\">\n  <w:name w:val=\"author\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"address\"/>\n  <w:pPr>\n    <w:spacing w:after=\"200\" w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n</w:style>\n",
+    "bulletitem": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"bulletitem\">\n  <w:name w:val=\"bulletitem\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"2\"/>\n    </w:numPr>\n    <w:spacing w:before=\"160\" w:after=\"160\"/>\n    <w:contextualSpacing/>\n  </w:pPr>\n</w:style>\n",
+    "dashitem": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"dashitem\">\n  <w:name w:val=\"dashitem\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"4\"/>\n    </w:numPr>\n    <w:spacing w:before=\"160\" w:after=\"160\"/>\n    <w:contextualSpacing/>\n  </w:pPr>\n</w:style>\n",
+    "e-mail": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:customStyle=\"1\" w:styleId=\"e-mail\">\n  <w:name w:val=\"e-mail\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Courier\" w:hAnsi=\"Courier\"/>\n    <w:noProof/>\n  </w:rPr>\n</w:style>\n",
+    "equation": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"equation\">\n  <w:name w:val=\"equation\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:pPr>\n    <w:tabs>\n      <w:tab w:val=\"center\" w:pos=\"3289\"/>\n      <w:tab w:val=\"right\" w:pos=\"6917\"/>\n    </w:tabs>\n    <w:spacing w:before=\"160\" w:after=\"160\"/>\n    <w:ind w:firstLine=\"0\"/>\n  </w:pPr>\n</w:style>\n",
+    "figurecaption": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"figurecaption\">\n  <w:name w:val=\"figurecaption\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:pPr>\n    <w:keepLines/>\n    <w:spacing w:before=\"120\" w:after=\"240\" w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "footnote reference": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:styleId=\"footnote reference\">\n  <w:name w:val=\"footnote reference\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:rPr>\n    <w:position w:val=\"0\"/>\n    <w:vertAlign w:val=\"superscript\"/>\n  </w:rPr>\n</w:style>\n",
+    "footer": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"footer\">\n  <w:name w:val=\"footer\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsia=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/>\n    <w:sz w:val=\"20\"/>\n    <w:szCs w:val=\"20\"/>\n  </w:rPr>\n</w:style>\n",
+    "heading1": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"heading1\">\n  <w:name w:val=\"heading1\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"p1a\"/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:suppressAutoHyphens/>\n    <w:spacing w:before=\"360\" w:after=\"240\" w:line=\"300\" w:lineRule=\"atLeast\"/>\n    <w:ind w:left=\"567\" w:hanging=\"567\"/>\n    <w:jc w:val=\"left\"/>\n    <w:outlineLvl w:val=\"0\"/>\n    <w:numPr>\n      <w:numId w:val=\"7\"/>\n    </w:numPr>\n  </w:pPr>\n  <w:rPr>\n    <w:b/>\n    <w:sz w:val=\"24\"/>\n  </w:rPr>\n</w:style>\n",
+    "heading 1": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"heading 1\">\n  <w:name w:val=\"heading 1\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"p1a\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:suppressAutoHyphens/>\n    <w:spacing w:before=\"360\" w:after=\"240\" w:line=\"300\" w:lineRule=\"atLeast\"/>\n    <w:ind w:left=\"567\" w:hanging=\"567\"/>\n    <w:jc w:val=\"left\"/>\n    <w:outlineLvl w:val=\"0\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:b/>\n    <w:sz w:val=\"24\"/>\n  </w:rPr>\n</w:style>\n",
+    "heading2": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"heading2\">\n  <w:name w:val=\"heading2\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"p1a\"/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:suppressAutoHyphens/>\n    <w:spacing w:before=\"360\" w:after=\"160\"/>\n    <w:ind w:left=\"567\" w:hanging=\"567\"/>\n    <w:jc w:val=\"left\"/>\n    <w:outlineLvl w:val=\"1\"/>\n    <w:numPr>\n      <w:ilvl w:val=\"1\"/>\n      <w:numId w:val=\"7\"/>\n    </w:numPr>\n  </w:pPr>\n  <w:rPr>\n    <w:b/>\n  </w:rPr>\n</w:style>\n",
+    "heading 2": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"heading 2\">\n  <w:name w:val=\"heading 2\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"p1a\"/>\n  <w:qFormat/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:suppressAutoHyphens/>\n    <w:spacing w:before=\"360\" w:after=\"160\"/>\n    <w:ind w:left=\"567\" w:hanging=\"567\"/>\n    <w:jc w:val=\"left\"/>\n    <w:outlineLvl w:val=\"1\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:b/>\n  </w:rPr>\n</w:style>\n",
+    "heading 3": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"heading 3\">\n  <w:name w:val=\"heading 3\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:spacing w:before=\"360\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:outlineLvl w:val=\"2\"/>\n    <w:b/>\n  </w:pPr>\n</w:style>\n",
+    "heading3": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:customStyle=\"1\" w:styleId=\"heading3\">\n  <w:name w:val=\"heading3\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:rPr>\n    <w:b/>\n  </w:rPr>\n</w:style>\n",
+    "acknowlegments": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"acknowlegments\">\n  <w:name w:val=\"acknowlegments\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"acknowlegments\"/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:spacing w:before=\"240\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:spacing w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:b/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "heading 4": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"heading 4\">\n  <w:name w:val=\"heading 4\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:qFormat/>\n  <w:pPr>\n    <w:spacing w:before=\"240\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:outlineLvl w:val=\"3\"/>\n    <w:i/>\n  </w:pPr>\n</w:style>\n",
+    "heading4": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:customStyle=\"1\" w:styleId=\"heading4\">\n  <w:name w:val=\"heading4\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:rPr>\n    <w:i/>\n  </w:rPr>\n</w:style>\n",
+    "headings": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:customStyle=\"1\" w:styleId=\"headings\">\n  <w:name w:val=\"headings\"/>\n  <w:basedOn w:val=\"arabnumitem\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"7\"/>\n    </w:numPr>\n  </w:pPr>\n</w:style>\n",
+    "Hyperlink": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:styleId=\"Hyperlink\">\n  <w:name w:val=\"Hyperlink\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:rPr>\n    <w:color w:val=\"auto\"/>\n    <w:u w:val=\"none\"/>\n  </w:rPr>\n</w:style>\n",
+    "image": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"image\">\n  <w:name w:val=\"image\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:pPr>\n    <w:spacing w:before=\"240\" w:after=\"120\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n</w:style>\n",
+    "itemization1": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:customStyle=\"1\" w:styleId=\"itemization1\">\n  <w:name w:val=\"itemization1\"/>\n  <w:basedOn w:val=\"No List\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"1\"/>\n    </w:numPr>\n  </w:pPr>\n</w:style>\n",
+    "itemization2": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:customStyle=\"1\" w:styleId=\"itemization2\">\n  <w:name w:val=\"itemization2\"/>\n  <w:basedOn w:val=\"No List\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"3\"/>\n    </w:numPr>\n  </w:pPr>\n</w:style>\n",
+    "keywords": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"keywords\">\n  <w:name w:val=\"keywords\"/>\n  <w:basedOn w:val=\"abstract\"/>\n  <w:next w:val=\"heading1\"/>\n  <w:pPr>\n    <w:spacing w:before=\"220\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:contextualSpacing w:val=\"0\"/>\n    <w:jc w:val=\"left\"/>\n  </w:pPr>\n</w:style>\n",
+    "header": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"header\">\n  <w:name w:val=\"header\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:pPr>\n    <w:tabs>\n      <w:tab w:val=\"center\" w:pos=\"4536\"/>\n      <w:tab w:val=\"right\" w:pos=\"9072\"/>\n    </w:tabs>\n    <w:ind w:firstLine=\"0\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n    <w:szCs w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "numitem": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"numitem\">\n  <w:name w:val=\"numitem\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"6\"/>\n    </w:numPr>\n    <w:spacing w:before=\"160\" w:after=\"160\"/>\n    <w:contextualSpacing/>\n  </w:pPr>\n</w:style>\n",
+    "p1a": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"p1a\">\n  <w:name w:val=\"p1a\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:pPr>\n    <w:ind w:firstLine=\"0\"/>\n  </w:pPr>\n</w:style>\n",
+    "programcode": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"programcode\">\n  <w:name w:val=\"programcode\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:tabs>\n      <w:tab w:val=\"left\" w:pos=\"227\"/>\n      <w:tab w:val=\"left\" w:pos=\"454\"/>\n      <w:tab w:val=\"left\" w:pos=\"680\"/>\n      <w:tab w:val=\"left\" w:pos=\"907\"/>\n      <w:tab w:val=\"left\" w:pos=\"1134\"/>\n      <w:tab w:val=\"left\" w:pos=\"1361\"/>\n      <w:tab w:val=\"left\" w:pos=\"1588\"/>\n      <w:tab w:val=\"left\" w:pos=\"1814\"/>\n      <w:tab w:val=\"left\" w:pos=\"2041\"/>\n      <w:tab w:val=\"left\" w:pos=\"2268\"/>\n      <w:tab w:val=\"left\" w:pos=\"2495\"/>\n      <w:tab w:val=\"left\" w:pos=\"2722\"/>\n      <w:tab w:val=\"left\" w:pos=\"2948\"/>\n      <w:tab w:val=\"left\" w:pos=\"3175\"/>\n      <w:tab w:val=\"left\" w:pos=\"3402\"/>\n      <w:tab w:val=\"left\" w:pos=\"3629\"/>\n      <w:tab w:val=\"left\" w:pos=\"3856\"/>\n      <w:tab w:val=\"left\" w:pos=\"4082\"/>\n      <w:tab w:val=\"left\" w:pos=\"4309\"/>\n      <w:tab w:val=\"left\" w:pos=\"4536\"/>\n      <w:tab w:val=\"left\" w:pos=\"4763\"/>\n      <w:tab w:val=\"left\" w:pos=\"4990\"/>\n      <w:tab w:val=\"left\" w:pos=\"5216\"/>\n      <w:tab w:val=\"left\" w:pos=\"5443\"/>\n      <w:tab w:val=\"left\" w:pos=\"5670\"/>\n      <w:tab w:val=\"left\" w:pos=\"5897\"/>\n      <w:tab w:val=\"left\" w:pos=\"6124\"/>\n      <w:tab w:val=\"left\" w:pos=\"6350\"/>\n      <w:tab w:val=\"left\" w:pos=\"6577\"/>\n    </w:tabs>\n    <w:spacing w:before=\"160\" w:after=\"160\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:contextualSpacing/>\n    <w:jc w:val=\"left\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Courier\" w:hAnsi=\"Courier\"/>\n  </w:rPr>\n</w:style>\n",
+    "referenceitem": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"referenceitem\">\n  <w:name w:val=\"referenceitem\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"9\"/>\n    </w:numPr>\n    <w:spacing w:line=\"220\" w:lineRule=\"atLeast\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "referencelist": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"numbering\" w:customStyle=\"1\" w:styleId=\"referencelist\">\n  <w:name w:val=\"referencelist\"/>\n  <w:basedOn w:val=\"No List\"/>\n  <w:semiHidden/>\n  <w:pPr>\n    <w:numPr>\n      <w:numId w:val=\"8\"/>\n    </w:numPr>\n  </w:pPr>\n</w:style>\n",
+    "runningheadleft": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"runningheadleft\">\n  <w:name w:val=\"runninghead left\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"left\"/>\n    <w:tabs>\n      <w:tab w:val=\"left\" w:pos=\"680\"/>\n    </w:tabs>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"left\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n    <w:szCs w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "runningheadright": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"runningheadright\">\n  <w:name w:val=\"runninghead right\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:pPr>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"left\"/>\n    <w:tabs>\n      <w:tab w:val=\"right\" w:pos=\"6237\"/>\n      <w:tab w:val=\"right\" w:pos=\"6917\"/>\n    </w:tabs>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"left\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:bCs/>\n    <w:sz w:val=\"18\"/>\n    <w:szCs w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "page number": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:styleId=\"page number\">\n  <w:name w:val=\"page number\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "papertitle": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"papertitle\">\n  <w:name w:val=\"papertitle\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"author\"/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:suppressAutoHyphens/>\n    <w:spacing w:after=\"480\" w:line=\"360\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:b/>\n    <w:sz w:val=\"28\"/>\n  </w:rPr>\n</w:style>\n",
+    "papersubtitle": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"papersubtitle\">\n  <w:name w:val=\"papersubtitle\"/>\n  <w:basedOn w:val=\"papertitle\"/>\n  <w:next w:val=\"author\"/>\n  <w:pPr>\n    <w:spacing w:before=\"120\" w:line=\"280\" w:lineRule=\"atLeast\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"24\"/>\n  </w:rPr>\n</w:style>\n",
+    "tablecaption": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"tablecaption\">\n  <w:name w:val=\"tablecaption\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:spacing w:before=\"240\" w:after=\"120\" w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:firstLine=\"0\"/>\n    <w:jc w:val=\"center\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "url": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:customStyle=\"1\" w:styleId=\"url\">\n  <w:name w:val=\"url\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Courier\" w:hAnsi=\"Courier\"/>\n    <w:noProof/>\n  </w:rPr>\n</w:style>\n",
+    "ORCID": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"character\" w:customStyle=\"1\" w:styleId=\"ORCID\">\n  <w:name w:val=\"ORCID\"/>\n  <w:basedOn w:val=\"Default Paragraph Font\"/>\n  <w:rPr>\n    <w:position w:val=\"0\"/>\n    <w:vertAlign w:val=\"superscript\"/>\n  </w:rPr>\n</w:style>\n",
+    "footnote text": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:styleId=\"footnote text\">\n  <w:name w:val=\"footnote text\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:semiHidden/>\n  <w:pPr>\n    <w:spacing w:line=\"220\" w:lineRule=\"atLeast\"/>\n    <w:ind w:left=\"227\" w:hanging=\"227\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"18\"/>\n  </w:rPr>\n</w:style>\n",
+    "ReferenceLine": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"ReferenceLine\">\n  <w:name w:val=\"ReferenceLine\"/>\n  <w:basedOn w:val=\"p1a\"/>\n  <w:semiHidden/>\n  <w:unhideWhenUsed/>\n  <w:pPr>\n    <w:spacing w:line=\"200\" w:lineRule=\"exact\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:sz w:val=\"16\"/>\n  </w:rPr>\n</w:style>\n"
+  },
+  "package_parts": {
+    "customXml/item1.xml": "c8092edbb672f8c93f1d5ef66539a6f169462ba8738b785b59cc5d96f4aca59a",
+    "customXml/itemProps1.xml": "0ffdbe7819e4a89caa7cacbe2a993fc76938f8ebe8a8a982d178cbf5a80adde0",
+    "customXml/_rels/item1.xml.rels": "80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0",
+    "docProps/app.xml": "aed444b8720c8b0c43861d3ad688af16d2d836bf7f3a9c11740945c7f75dd320",
+    "docProps/core.xml": "b5308b835c48eda4f1727fbd92eee8cc1186f65251587cfe3b751733181fd063",
+    "word/charts/chart1.xml": "c3a49e1b9fec2cde0b4ac9ff4b17d486e3098fc51fc6a5c25d9765319fc114c0",
+    "word/charts/_rels/chart1.xml.rels": "768bc800ceba16e8a6e694eb2e9d40a7c45fe3b74f40f39bbb6f3072476fc0f2",
+    "word/document.xml": "dc9affa3c678d8ebd47fae8414269e594ec089a355468e980a1054b15434f85a",
+    "word/endnotes.xml": "d5a98e7e24482df837e0e93ff536688e49f3c6cebf2558a9380aa2f685a21839",
+    "word/fontTable.xml": "b74706b084fd48a5eeaa75f12b1a7be3bf92e08136bf120d37a1ea7ca31ceadc",
+    "word/footer1.xml": "dac33dbf46c77f0ad12df2485dc16b0b86a7b0124ce14b394de28557f8f79af2",
+    "word/footer2.xml": "dac33dbf46c77f0ad12df2485dc16b0b86a7b0124ce14b394de28557f8f79af2",
+    "word/footer3.xml": "dac33dbf46c77f0ad12df2485dc16b0b86a7b0124ce14b394de28557f8f79af2",
+    "word/footnotes.xml": "0decd107029ee0396098c53121e25ffd05eb388ca1b4e8393851277716379d8f",
+    "word/header1.xml": "3820e6a6c6ca94a4f7bdbfed188da1a89de62ae121a97c7c0cb007a667bc052e",
+    "word/header2.xml": "069a695c44bb6086fd728c823fb353270b4ad10d66b20cb0989e40b1ad2e4129",
+    "word/header3.xml": "a51bf3fa348961ff9ba09b549703f9397dc4a21b9af5a25698939da16dd43cb8",
+    "word/numbering.xml": "e6f75581740741a6c063633e91b6a4bd3d681b21e20e9ae8f2a2eb19a588e825",
+    "word/settings.xml": "6cb2f42d93f81fbceb551b8dbb97a32bb674ea59a98474ed9e980fac018a40fc",
+    "word/styles.xml": "fc9195e636ac1f7e58d979438c475308377dddd7b8852e1df60323d096b820f4",
+    "word/theme/theme1.xml": "69c61d2116fa859f1f0f0bf63bea5ee49b9ff577359e8d9eb4bfe54e446c41bf",
+    "word/webSettings.xml": "3d7800a2ac39a10a7feb274b8c176e6376685e50d46689dbcda4b2ad66eddcf8",
+    "word/_rels/document.xml.rels": "694194e0470c8b0add875278afdcc3ea8c34eda6846a61223099fdf7f57d847b",
+    "[Content_Types].xml": "95f643148a19b843de95e85aeb42725eda3f90d7ec568166b49a352c185582db",
+    "_rels/.rels": "a76c44cf6b278166bfc93edce0a98846be30e584462153ba97fa683469ff5916"
+  }
+}

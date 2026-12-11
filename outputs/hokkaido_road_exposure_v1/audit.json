@@ -1,0 +1,40 @@
+{
+  "road_archive_date": "2018-01-01",
+  "archive_source": "https://download.geofabrik.de/asia/japan/hokkaido/hokkaido-180101-free.shp.zip",
+  "road_records": 4221,
+  "road_geometry_length_km_in_bbox": 1777.6634021270156,
+  "scored_length_km_by_partition": {
+    "train": 457.078403581935,
+    "validation": 79.05359765825126,
+    "test": 135.08926854759562
+  },
+  "unscored_road_geometry_length_km": 1106.4421323392337,
+  "heldout_segment_records": 1007,
+  "heldout_inspection_candidate_length_km": 37.31981146212465,
+  "heldout_inspection_candidate_segments": 257,
+  "heldout_length_km_by_road_class": {
+    "motorway": 3.32828125442209,
+    "path": 16.961045776617564,
+    "primary": 4.667182912620662,
+    "residential": 53.397157421241104,
+    "secondary": 7.306536135888239,
+    "service": 1.404359797528023,
+    "tertiary": 12.026466795206915,
+    "track": 0.3488459776890753,
+    "unclassified": 35.64939247638196
+  },
+  "threshold_from_validation": 0.3798831217195551,
+  "selected_model": "random_forest__terrain_insar",
+  "source_roads_sha256": "41c3b1b8d113382cc4ea15977d536faee9b64edf111caba9f868f28abf41ef5e",
+  "selection_lock_sha256": "b034625efefbd6f718c487c064e677e3392a2e0ef16bf9d868d49e35641f0e74",
+  "original_model_retrained": false,
+  "scope": "Exposure demonstration using mapped road/cell intersections; no infrastructure labels or road-conditioned GNN training",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0; extract by Geofabrik; clipped and intersected by this project",
+  "limitations": [
+    "January archive predates earthquake by about eight months; exact source cutoff and completeness unverified.",
+    "Lengths count mapped way geometry, not certified unique physical road corridors.",
+    "Roads in buffer gaps and excluded cells have unknown scores, not zero hazard.",
+    "Candidate length is an inspection-screening output, not damaged-road length or passability.",
+    "Training and validation exposure must not be represented as held-out evaluation."
+  ]
+}

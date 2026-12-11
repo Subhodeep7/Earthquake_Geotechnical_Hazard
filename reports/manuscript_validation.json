@@ -1,0 +1,12 @@
+{
+  "editable_tables": 4,
+  "figures_with_alt_text": 3,
+  "primary_AP_table_matches_locked_results": true,
+  "rendered_pages": 7,
+  "blank_pages": 0,
+  "renderer": "Microsoft Word PDF export; LibreOffice unavailable",
+  "docx_sha256": "0c57a8ef9fa9b0c8095eeee4738f6f4e4ba4bf5507913758f735800724c6ff89",
+  "render_pdf_sha256": "7187f90204b06d382e917d347f606127a9313a06ea570cabc444634e5ecce959",
+  "status": "Review draft only; author fields, reference completion, figure finalisation and venue template/page limit remain pending",
+  "visual_review": "All seven Word-rendered pages inspected; no clipping, overlap or blank pages. Publication figure-size checks remain pending the venue template."
+}

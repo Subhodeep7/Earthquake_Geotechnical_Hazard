@@ -1,0 +1,17 @@
+[
+  {
+    "file": "hazard_map.png",
+    "caption": "Fig. 1. Buffered partitions, mapped inventory and selected-model held-out scores. White regions are excluded or unscored, not low hazard. Predictive support is approximately 250 m.",
+    "alt_text": "Three maps show buffered training validation and test blocks, binary mapped ground-failure labels, and Random Forest scores only in held-out cells. White areas have no evaluated score."
+  },
+  {
+    "file": "graph_signal_diagnostic.png",
+    "caption": "Fig. 2. Development-only graph diagnostics. Left: label agreement relative to within-block permutations. Right: compare models within each diagnostic group; group prevalences differ.",
+    "alt_text": "Observed training-edge label agreement is 0.879 versus 0.786 after within-block shuffling. At mixed-label validation neighbourhoods MLP AP is 0.736 and GCN AP 0.638. At same-label neighbourhoods their AP values are 0.969 and 0.970."
+  },
+  {
+    "file": "hokkaido_road_exposure.png",
+    "caption": "Fig. 3. Historical road exposure using frozen held-out terrain scores. Grey roads are unscored. Road data: OpenStreetMap contributors, ODbL 1.0; Geofabrik archive, modified by this study.",
+    "alt_text": "Two maps show January 2018 road geometry over held-out cells and the same roads coloured by their intersected terrain-cell score. Unscored roads remain grey. Colours do not indicate observed damage or route safety."
+  }
+]

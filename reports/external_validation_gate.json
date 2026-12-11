@@ -1,0 +1,28 @@
+{
+  "event": "2016 Kumamoto",
+  "protocol": "configs/cross_event_protocol_v1.json",
+  "eligible_to_run_external_test": false,
+  "gate_results": {
+    "inventory_geometry_and_matching_meshes": "passed: 80541 meshes",
+    "minimum_positive_negative_counts": "passed: 1268 positive and 79273 negative",
+    "observed_radar_products_available": "passed: official observed tracks 028 and 126 identified",
+    "source_units": "passed: centimetres on official provider page",
+    "documented_CRS": "not established: both TIFF CRS tags absent; consulted provider pages do not establish datum",
+    "documented_zero_missingness_semantics": "not established",
+    "pair_timing_and_label_event_alignment": "partial: Kobayashi et al. section 2.1 confirms 15\u201329 April 2016 acquisitions; alignment with the combined earthquake-sequence inventory remains unresolved",
+    "minimum_positive_radar_coverage": "not measured; full raster acquisition deferred until metadata is resolved",
+    "label_independence": "unresolved: original NIED release lists aerial photographs, satellite images and airborne SAR; later article describes aerial-only NIED mapping; exact release inputs need reconciliation"
+  },
+  "actions_completed": [
+    "Prepared and cleaned external inventory",
+    "Inspected official radar headers",
+    "Checked published provider and paper pages",
+    "Saved prospective protocol without relaxing gates"
+  ],
+  "external_model_inference_performed": false,
+  "external_accuracy_claimed": false,
+  "decision": "Do not execute external test until required documentation, coverage and label independence are established. Do not choose assumptions by test performance.",
+  "source_evidence_review": "reports/source_evidence_review.md",
+  "inventory_source_audit": "reports/external_inventory_strata.json",
+  "prospective_reporting_addendum": "Report pooled and source-stratified metrics with unchanged model/threshold if all existing gates pass; specified before external inference"
+}

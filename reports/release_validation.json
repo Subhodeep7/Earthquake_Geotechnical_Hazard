@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "locked_models": 30,
+  "prescribed_comparisons": 12,
+  "heldout_cells": 1353,
+  "model_and_code_hashes_match": true,
+  "saved_prediction_metrics_match": true,
+  "gis_scores_match_saved_test_predictions": true,
+  "test_models_refitted": false,
+  "manifest_files": 253,
+  "unresolved": [
+    "Road archive is January 2018; no road damage validation",
+    "Single earthquake and seven test blocks",
+    "Raster CRS and exact-zero assumptions require provider confirmation"
+  ]
+}

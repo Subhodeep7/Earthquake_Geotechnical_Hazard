@@ -1,0 +1,66 @@
+1. Bolded all four Table N. and three Fig. N. labels; caption text and position unchanged.
+
+2. Removed direct space-before overrides from 10 heading2 paragraphs; supplied 18 pt style spacing is inherited.
+
+3. Changed keywords to Title Case, comma separators and a final period.
+
+4. Hyphenated Earthquake-Induced in the title; document-properties title now includes the existing subtitle.
+
+5. Centred all four tables at fixed text-block width (6918 twips), preserving column proportions and p1a cells. Applied 1.5 pt top/bottom rules and 0.75 pt header rule; removed body-row and vertical rules.
+
+6. Removed Declarations, Data and Code Availability and Author Declarations standalone headings. Applied template acknowledgments style (acknowlegments, 9 pt) to the four declaration paragraphs and added the bold run-in Data and Code Availability. label. Retained bold Disclosure of Interests. and AI Assistance. labels and all declaration text.
+
+7. Replaced Figure 1/Figure 3 with Fig. 1/Fig. 3 in running text. Added Table 1 to the opening data paragraph and Table 2 to the partition-assignment paragraph; figure extents and media remain unchanged at text width.
+
+8. Removed author review draft from subject; set manuscript creation date to 2 December 2026 and modification to this edit time (UTC). Removed unused chart1.xml, its document relationship, chart relationship part if present, and content-type entry.
+
+9. Added GSI 2026 inventory and GSI 2025 radar-data author-year citations at their first data mentions; expanded GSI in the first citation.
+
+10. Reordered GSI 2025 before 2026 and Iwahashi & Endo 2023 before Iwahashi, Endo & Nakano 2022; reference wording unchanged.
+
+11. Retained the Yamagishi reference warning verbatim: Chapter pagination requires verification. AUTHOR ACTION: verify and supply chapter page range before submission.
+
+12. Defined GSI, RF, LiDAR, MMI, PGA and PGV at their first body use. The abstract has no abbreviated RF and remains entirely unchanged.
+
+Exact text changes:
+BEFORE: Keywords: earthquake-induced landslides; InSAR; graph convolution; spatial evaluation; radar availability; infrastructure exposure
+AFTER: Keywords: Earthquake-Induced Landslides, InSAR, Graph Convolution, Spatial Evaluation, Radar Availability, Infrastructure Exposure.
+
+BEFORE: Observed InSAR and Spatial Graph Learning for Earthquake Induced Ground Failure Mapping
+AFTER: Observed InSAR and Spatial Graph Learning for Earthquake-Induced Ground Failure Mapping
+
+BEFORE: The selected Random Forest AP interval is [0.619, 0.923]. Both focal contrast intervals include zero (Table 4). The results therefore do not establish graph superiority or a robust incremental Random Forest benefit from LOS summaries beyond availability. The terrain-to-radar gain cannot be attributed wholly to measured deformation. Figure 1 shows the geographic separation and the held-out output support.
+AFTER: The selected Random Forest AP interval is [0.619, 0.923]. Both focal contrast intervals include zero (Table 4). The results therefore do not establish graph superiority or a robust incremental Random Forest benefit from LOS summaries beyond availability. The terrain-to-radar gain cannot be attributed wholly to measured deformation. Fig. 1 shows the geographic separation and the held-out output support.
+
+BEFORE: The January 2018 Geofabrik extract supplies 4,221 clipped OpenStreetMap road/path records. Intersecting them with held-out cells yields 1,007 segment records spanning 135.09 km of mapped way geometry. Of these, 257 segments totalling 37.32 km lie above the frozen validation threshold. They are inspection-screening candidates, not observed damaged roads. Figure 3 illustrates this downstream use of terrain scores.
+AFTER: The January 2018 Geofabrik extract supplies 4,221 clipped OpenStreetMap road/path records. Intersecting them with held-out cells yields 1,007 segment records spanning 135.09 km of mapped way geometry. Of these, 257 segments totalling 37.32 km lie above the frozen validation threshold. They are inspection-screening candidates, not observed damaged roads. Fig. 3 illustrates this downstream use of terrain scores.
+
+BEFORE: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory. Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations are used here; raw single-look complex satellite data were not independently reprocessed.
+AFTER: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory (Geospatial Information Authority of Japan [GSI] 2026). Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations are used here; raw single-look complex satellite data were not independently reprocessed.
+
+BEFORE: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory (Geospatial Information Authority of Japan [GSI] 2026). Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations are used here; raw single-look complex satellite data were not independently reprocessed.
+AFTER: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory (Geospatial Information Authority of Japan [GSI] 2026). Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations (Geospatial Information Authority of Japan 2025) are used here; raw single-look complex satellite data were not independently reprocessed.
+
+BEFORE: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory (Geospatial Information Authority of Japan [GSI] 2026). Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations (Geospatial Information Authority of Japan 2025) are used here; raw single-look complex satellite data were not independently reprocessed.
+AFTER: The 6 September 2018 Hokkaido Eastern Iburi earthquake provides overlapping observed radar products and a public ground-failure inventory (Geospatial Information Authority of Japan [GSI] 2026). Kobayashi et al. (2019) analysed three ALOS-2 tracks for crustal deformation. Their published processed observations (Geospatial Information Authority of Japan 2025) are used here; raw single-look complex satellite data were not independently reprocessed (Table 1).
+
+BEFORE: Block assignment uses a fixed hash and seed before model fitting. Excluded borders create at least a 1 km gap between retained polygons across blocks; measured minimum cross-partition centroid distances exceed 1.27 km. There are no cross-partition graph edges. Spatial structure motivates this design (Roberts et al. 2017), but the chosen gap does not certify independence of every failure or remove longer-range dependence. This is an interspersed spatial holdout within one event, not geographic or event transfer.
+AFTER: Block assignment uses a fixed hash and seed before model fitting (Table 2). Excluded borders create at least a 1 km gap between retained polygons across blocks; measured minimum cross-partition centroid distances exceed 1.27 km. There are no cross-partition graph edges. Spatial structure motivates this design (Roberts et al. 2017), but the chosen gap does not certify independence of every failure or remove longer-range dependence. This is an interspersed spatial holdout within one event, not geographic or event transfer.
+
+BEFORE: The two GSI label layers contain 11,903 matching meshes, with 3,317 positives in their union. The existence field indicates whether sampled inventory points occur in a mesh; it is not an exact polygon-intersection label or a count of independent failures. GSI documents aerial-photo and post-event LiDAR interpretation, with the original interpretation credited to Yamagishi (Yamagishi and Iwahashi 2020; Iwahashi et al. 2022; Iwahashi and Endo 2023). The source vector datum is JGD2000 (EPSG:4612). A zero label means no sampled inventory point, not independently verified stable ground.
+AFTER: The two GSI label layers contain 11,903 matching meshes, with 3,317 positives in their union. The existence field indicates whether sampled inventory points occur in a mesh; it is not an exact polygon-intersection label or a count of independent failures. GSI documents aerial-photo and post-event light detection and ranging (LiDAR) interpretation, with the original interpretation credited to Yamagishi (Yamagishi and Iwahashi 2020; Iwahashi et al. 2022; Iwahashi and Endo 2023). The source vector datum is JGD2000 (EPSG:4612). A zero label means no sampled inventory point, not independently verified stable ground.
+
+BEFORE: Logistic regression uses balanced class weights and C=1. Random Forest uses 300 trees, maximum depth 12, minimum leaf size five, square-root feature sampling and balanced-subsample weights. The multilayer perceptron (MLP) and graph convolutional network (GCN) each have two 32-unit hidden layers, ReLU activation and 0.2 dropout. They have identical trainable parameter counts for a given feature set; the GCN additionally aggregates neighbours.
+AFTER: Logistic regression uses balanced class weights and C=1. Random Forest (RF) uses 300 trees, maximum depth 12, minimum leaf size five, square-root feature sampling and balanced-subsample weights. The multilayer perceptron (MLP) and graph convolutional network (GCN) each have two 32-unit hidden layers, ReLU activation and 0.2 dropout. They have identical trainable parameter counts for a given feature set; the GCN additionally aggregates neighbours.
+
+BEFORE: After primary evaluation, separate development-only analyses examine zero encoding, shaking context, geographic influence and graph boundaries. They reuse training/validation data and are explicitly exploratory. None changes the locked primary model, threshold or held-out results. The zero-encoding supplement retains finite zeros, while the shaking supplement adds MMI and log-transformed PGA and PGV from a retrospective USGS ShakeMap revision. Neither constitutes independent replication.
+AFTER: After primary evaluation, separate development-only analyses examine zero encoding, shaking context, geographic influence and graph boundaries. They reuse training/validation data and are explicitly exploratory. None changes the locked primary model, threshold or held-out results. The zero-encoding supplement retains finite zeros, while the shaking supplement adds modified Mercalli intensity (MMI) and log-transformed peak ground acceleration (PGA) and peak ground velocity (PGV) from a retrospective USGS ShakeMap revision. Neither constitutes independent replication.
+
+13. VERIFICATION
+ZIP integrity, all XML and internal relationships pass. Existing scientific paragraph and table text matches after allowing only listed edits; abstract XML, drawing XML, media, styles, headers, footers and section geometry are preserved. Rendered PDF: 10 pages, all inspected.
+No clipped or overlapping captions, tables or references.
+Approximately 30 mm of unused text-block height at bottom of page 7 because Fig. 3 and caption move together to page 8.
+Fig. 1 moves to page 6; preceding page 5 has only a small residual gap (about 10 mm).
+No large gaps caused by tables moving to the next page.
+Final reference page is partially filled; this is end-of-document whitespace.
+Fonts, margins and figure sizes were not reduced.

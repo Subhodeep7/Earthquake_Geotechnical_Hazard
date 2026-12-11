@@ -1,0 +1,12 @@
+{
+  "status": "Exploratory development-only diagnostic after primary evaluation; not fresh validation",
+  "partition": "validation",
+  "operation": "Score each block and pooled validation after removing each block; no retraining",
+  "pairs": [
+    ["gcn__terrain_insar", "mlp__terrain_insar"],
+    ["random_forest__terrain_insar", "random_forest__terrain_availability"],
+    ["random_forest__terrain_insar", "random_forest__terrain"]
+  ],
+  "metrics": ["average_precision", "roc_auc", "brier_score_uncalibrated"],
+  "policy": "Report every validation block; never use results to change primary selection, thresholds, features or test results. Single-class block AP/AUC are reported as null. Leave-one-block-out scoring is not leave-one-block-out model training."
+}

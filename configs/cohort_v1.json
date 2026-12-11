@@ -1,0 +1,15 @@
+{
+  "version": "palu_300m_v1",
+  "cell_size_m": 300,
+  "block_size_m": 6000,
+  "block_border_buffer_m": 300,
+  "survey_border_buffer_m": 150,
+  "split_seed": "palu-research-2026-12-01-v1",
+  "split_hash_buckets": {"train": [0,1,2,3,4,5], "validation": [6,7], "test": [8,9]},
+  "target": "Any positive-area intersection with a published co-seismic landslide polygon",
+  "negative_definition": "No mapped co-seismic landslide in surveyed cell; not verified stable terrain",
+  "water_fraction_exclusion_above": 0.5,
+  "minimum_positive_cells_per_split": 20,
+  "graph": "Four-neighbor cell adjacency within the same split only",
+  "full_deformation_experiment": "blocked_by_missing_quality_controlled_displacement"
+}

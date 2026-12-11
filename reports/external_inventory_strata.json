@@ -1,0 +1,43 @@
+{
+  "status": "External inventory feasibility only; no new eligibility rule or model scoring",
+  "source_groups": {
+    "NIED": {
+      "cells": 74392,
+      "positive": 435,
+      "slope_failure": 425,
+      "landslide": 13,
+      "both_types": 3,
+      "water_over_50_percent": 1033,
+      "fully_inside_header_bounds": 74107,
+      "positive_fully_inside_header_bounds": 434,
+      "positive_blocks": 114,
+      "blocks": 274,
+      "negative": 73957,
+      "prevalence": 0.005847402946553393
+    },
+    "NILIM": {
+      "cells": 6149,
+      "positive": 833,
+      "slope_failure": 813,
+      "landslide": 85,
+      "both_types": 65,
+      "water_over_50_percent": 0,
+      "fully_inside_header_bounds": 6149,
+      "positive_fully_inside_header_bounds": 833,
+      "positive_blocks": 23,
+      "blocks": 26,
+      "negative": 5316,
+      "prevalence": 0.1354691819808099
+    }
+  },
+  "source_disagreement_between_hazard_layers": 0,
+  "header_bounds_interpretation": "Conditional on numeric header coordinates interpreted as longitude/latitude; NOT valid-pixel coverage and NOT datum confirmation",
+  "survey_interpretation": "Published mesh extent is not proof of uniform field survey or verified stable negatives",
+  "block_crs": "EPSG:32652",
+  "block_size_m": 5000,
+  "inventory_sha256": "3e973679f2023e550aedfdc1cbdaf9bba7cf7b806897b66d99549109bb26eac4",
+  "header_probe_sha256": "2e3603173a3cb1ba709ae612026b1438d692a57a08cfcb245bf35036895f939c",
+  "script_sha256": "65fedd47bb3363af2b5f69ce522023d325b201f8ebe00cda491ac866065ab91b",
+  "external_model_inference": false,
+  "external_test_eligible": false
+}

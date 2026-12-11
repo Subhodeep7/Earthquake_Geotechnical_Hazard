@@ -1,0 +1,51 @@
+{
+  "source": "C:\\Users\\mitra\\Documents\\Earthquake Geotechnical Hazard Mapping\\output\\manuscript\\Mitra_InSAR_Graph_Draft.docx",
+  "submitted_abstract": "C:\\Users\\mitra\\Documents\\Final IYGEC\\IYGEC abstract-2 INSAR.docx",
+  "source_sha256": "1f6895aa9813f34599f9b6886e4d3632eee3e8d63d5c672f5c9b0a368ecdadb8",
+  "output_sha256": "d4fbc2fc13a7b361ba96cd8ee9b23c31e69f8911f64314361c1441d2502e9752",
+  "modified_parts": [
+    "docProps/core.xml",
+    "word/document.xml",
+    "word/header2.xml"
+  ],
+  "section6_xml_unchanged": true,
+  "all_existing_numbers_unchanged": true,
+  "tables_figures_styles_geometry_unchanged": true,
+  "unlisted_paragraphs_xml_unchanged": true,
+  "scope_paragraph_words": 58,
+  "edits": [
+    {
+      "before": "Observed InSAR and Spatial Graph Learning for Earthquake Induced Ground Failure Mapping",
+      "after": "Observed InSAR and Spatial Graph Learning for Earthquake-Induced Geotechnical Ground-Failure Mapping"
+    },
+    {
+      "before": "Keywords: earthquake-induced landslides; InSAR; graph convolution; spatial evaluation; radar availability; infrastructure exposure",
+      "after": "Keywords: Earthquake-Induced Landslides, Geotechnical Hazards, InSAR, Graph Neural Networks, Spatial Evaluation, GIS, Remote Sensing."
+    },
+    {
+      "before": "Abstract. Post-earthquake ground-failure mapping can support inspection planning where field access is limited, but the added value of radar deformation and spatial graph learning requires controlled evaluation. We examine the 2018 Hokkaido Eastern Iburi earthquake using three published ALOS-2 line-of-sight displacement products, terrain and land cover on approximately 250 m inventory meshes. After quality exclusions and geographic buffering, 6,473 cells form a terrain graph. Logistic regression, Random Forest, a multilayer perceptron and a graph convolutional network are compared with terrain-only, radar-availability and full-radar predictors. Selection uses spatial validation blocks; 1,353 cells in seven separate test blocks are evaluated after the experiment is locked. The selected Random Forest achieves average precision of 0.887, compared with 0.652 for terrain alone and 0.871 with radar availability. Full-feature graph and non-graph neural models achieve 0.852 and 0.850, respectively. Paired block intervals include zero for both the graph advantage and the incremental Random Forest benefit from displacement summaries beyond availability. Historical roads illustrate downstream exposure screening without inferring observed infrastructure damage. The study provides a reproducible retrospective benchmark and demonstrates why missingness controls, spatial uncertainty and explicit data assumptions are necessary when interpreting apparent gains from InSAR-based learning.",
+      "after": "Abstract. Post-earthquake ground-failure mapping can support inspection planning where field access is limited, but the added value of radar deformation and spatial graph learning requires controlled evaluation. We examine the 2018 Hokkaido Eastern Iburi earthquake using three published ALOS-2 line-of-sight displacement products, terrain and land cover on approximately 250 m inventory meshes. After quality exclusions and geographic buffering, 6,473 cells form a terrain graph. Logistic regression, Random Forest, a multilayer perceptron and a graph convolutional network (GCN) are compared with terrain-only, radar-availability and full-radar predictors. Selection uses spatial validation blocks; 1,353 cells in seven separate test blocks are evaluated after the experiment is locked. The selected Random Forest achieves average precision of 0.887, compared with 0.652 for terrain alone and 0.871 with radar availability. Full-feature graph and non-graph neural models achieve 0.852 and 0.850, respectively. Paired block intervals include zero for both the graph advantage and the incremental Random Forest benefit from displacement summaries beyond availability. Historical roads illustrate downstream exposure screening without inferring observed infrastructure damage. The study provides a reproducible retrospective benchmark and demonstrates why missingness controls, spatial uncertainty and explicit data assumptions are necessary when interpreting apparent gains from InSAR-based learning."
+    },
+    {
+      "before": "For the Hokkaido earthquake, Aimaiti et al. (2019) investigated PALSAR-2 landslide mapping, and Jung and Yun (2020) compared coherent and incoherent detection methods, including difficulties in low-coherence terrain. Sakai et al. (2022) examined relationships between SAR-derived displacement, topography and coseismic landslides. Graph learning with InSAR is also established: Kuang et al. (2022) combined spatial aggregation and temporal attention for displacement forecasting. Consequently, combining InSAR and a graph network is not by itself a new contribution.",
+      "after": "For the Hokkaido earthquake, Aimaiti et al. (2019) investigated PALSAR-2 landslide mapping, and Jung and Yun (2020) compared coherent and incoherent detection methods, including difficulties in low-coherence terrain. Sakai et al. (2022) examined relationships between SAR-derived displacement, topography and coseismic landslides. Graph learning with InSAR is also established: Kuang et al. (2022) combined spatial aggregation and temporal attention for displacement forecasting. Consequently, combining InSAR and a graph neural network is not by itself a new contribution."
+    },
+    {
+      "before": "Observed radar products support a reproducible retrospective ground-failure mapping workflow, but controlled comparisons substantially qualify the interpretation of their gains. Random Forest is the selected model; the GCN does not show a reliable advantage over the matched MLP. Radar availability explains much of the RF improvement over terrain, while displacement values provide only a small and uncertain additional held-out gain. Explicit missingness controls, spatial uncertainty and transparent negative findings are therefore central to assessing the framework. Historical roads demonstrate exposure screening, with operational use requiring independent-event evaluation, source clarification and infrastructure-specific evidence.",
+      "after": "Observed radar products support a reproducible retrospective ground-failure mapping workflow, but controlled comparisons substantially qualify the interpretation of their gains. Random Forest is the selected model; the GCN does not show a reliable advantage over the matched MLP. Radar availability explains much of the RF improvement over terrain, while displacement values provide only a small and uncertain additional held-out gain. Explicit missingness controls, spatial uncertainty and transparent negative findings are therefore central to assessing the framework. Historical roads demonstrate exposure screening, with operational use requiring independent-event evaluation, source clarification and infrastructure-specific evidence. Future work could investigate an infrastructure-aware graph and evaluation in other earthquake-prone regions, including the Kumamoto candidate once its data requirements are met. Use for field-inspection planning would require independent-event evaluation, source clarification and infrastructure-specific evidence before operational suitability could be assessed."
+    }
+  ],
+  "insertions": [
+    "The broader aim is post-earthquake geotechnical hazard mapping using InSAR and graph neural networks (GNNs). This study narrows that aim to one measurable hazard: landslide-type ground failure after the 2018 Hokkaido earthquake, for which labelled inventory data are available. The tested graph convolutional network is one type of GNN. Subsidence, liquefaction and infrastructure damage are outside the scope.",
+    "The GIS-ready outputs are the held-out ground-failure score maps (Fig. 1) and the road-exposure overlay (Fig. 3). These outputs represent evaluated terrain-cell scores and intersected road exposure, not observed infrastructure damage or route passability."
+  ],
+  "conclusion_addition": "Future work could investigate an infrastructure-aware graph and evaluation in other earthquake-prone regions, including the Kumamoto candidate once its data requirements are met. Use for field-inspection planning would require independent-event evaluation, source clarification and infrastructure-specific evidence before operational suitability could be assessed.",
+  "rendered_pages": 10,
+  "all_pages_visually_inspected": true,
+  "layout_notes": [
+    "No clipping or overlapping text; revised running title fits.",
+    "Table 1 flows across pages 2 and 3 with its header repeated; table XML is unchanged.",
+    "Fig. 3 moves to page 8, leaving about 30 mm unused at the bottom of page 7.",
+    "All source styles, fonts, margins and figure sizes are preserved."
+  ]
+}

@@ -1,0 +1,8 @@
+Latest formatted draft: Mitra_InSAR_Graph_Draft.docx
+Confirmed author metadata applied on 2 December 2026.
+10 pages using the supplied template; macro-free DOCX.
+Original paper_draft.docx is retained as the earlier provisional-layout version.
+Author-year references are permitted by the supplied template.
+All four tables match the earlier draft exactly; model results were not changed.
+Remaining: venue page-limit verification, chapter pagination, larger figure micro-labels, final author review and data/code release decision.
+No ORCID or funding information was invented.

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "minimum_cross_split_centroid_distance_m": {
+    "train_validation": 1275.4834276130482,
+    "train_test": 1277.8986510633554,
+    "validation_test": 1388.1210571254292
+  },
+  "raster_grids_match": true,
+  "cross_split_edges": 0,
+  "duplicate_mesh_ids": 0,
+  "nonfinite_terrain_features": 0,
+  "test_scores_inspected": false
+}

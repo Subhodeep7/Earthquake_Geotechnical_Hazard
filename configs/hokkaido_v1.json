@@ -1,0 +1,19 @@
+{
+  "version": "hokkaido_gsi_mesh_v1",
+  "crs": "EPSG:32654",
+  "terrain_resolution_m": 30,
+  "block_size_m": 5000,
+  "block_buffer_m": 500,
+  "split_seed": "hokkaido-2018-research-2026-12-01-v1",
+  "split_hash_buckets": {"train": [0,1,2,3,4,5], "validation": [6,7], "test": [8,9]},
+  "label": "OR of official GSI slope-failure and landslide mesh existence",
+  "water_percent_exclude_above": 50,
+  "minimum_terrain_valid_fraction": 0.95,
+  "radar_zero_policy": "Conservatively exclude exact zero values as possible background; retain availability fractions",
+  "radar_crs_policy": "Source CRS tags absent; explicitly interpret source geographic coordinates as EPSG:4326; verify extent and record assumption",
+  "radar_unit_policy": "Provider download page specifies cm; divide by 100; preserve source sign without claiming vertical displacement",
+  "radar_paths": ["018", "116", "122"],
+  "graph": "Four-neighbor official mesh adjacency, no cross-split edges",
+  "minimum_positive_cells_per_split": 50,
+  "test_policy": "No model test evaluation until experiment selection is locked"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "C:\\Users\\mitra\\Documents\\Earthquake Geotechnical Hazard Mapping\\output\\manuscript\\Mitra_InSAR_Graph_Draft.docx",
+  "sha256": "1f6895aa9813f34599f9b6886e4d3632eee3e8d63d5c672f5c9b0a368ecdadb8",
+  "pages": 10,
+  "template_styles_unchanged": true,
+  "tables_match_previous_draft": true,
+  "figures": 3,
+  "author_metadata_confirmed": true,
+  "macro_free": true,
+  "visual_review": "All 10 pages inspected; no clipping or overlap. Figure micro-labels need enlargement for final publication.",
+  "remaining": [
+    "Verify venue page limit.",
+    "Verify outstanding chapter pagination.",
+    "Improve small figure labels at 122 mm print width.",
+    "Final author review and data/code release decision."
+  ]
+}

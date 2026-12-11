@@ -1,0 +1,116 @@
+{
+  "config": {
+    "status": "Exploratory mechanism diagnostic; no model selection or test scoring",
+    "seed": 20261202,
+    "permutations": 1000,
+    "null": "Permute training labels within each original 5 km block, preserving block prevalence and graph topology",
+    "graph_summary_partitions": [
+      "train",
+      "validation"
+    ],
+    "validation_slices": "Nodes with at least one oppositely labelled neighbour versus nodes with neighbours all sharing their label; isolated nodes separate",
+    "policy": "Labels define diagnostic slices only, never predictors. Permutation bands are descriptive: within-block exchangeability is not guaranteed. No causal attribution of GNN errors to smoothing."
+  },
+  "graph_summary": {
+    "train": {
+      "nodes": 4295,
+      "undirected_edges": 7874,
+      "components": 24,
+      "largest_component_nodes": 255,
+      "isolated_nodes": 0,
+      "degree_histogram": {
+        "1": 7,
+        "2": 138,
+        "3": 1135,
+        "4": 3015
+      },
+      "same_label_edge_fraction": 0.8789687579375158,
+      "opposite_label_edges": 953,
+      "boundary_nodes": 1114,
+      "positive_positive_edges": 1457,
+      "negative_negative_edges": 5464
+    },
+    "validation": {
+      "nodes": 825,
+      "undirected_edges": 1488,
+      "components": 6,
+      "largest_component_nodes": 240,
+      "isolated_nodes": 0,
+      "degree_histogram": {
+        "1": 6,
+        "2": 43,
+        "3": 220,
+        "4": 556
+      },
+      "same_label_edge_fraction": 0.7903225806451613,
+      "opposite_label_edges": 312,
+      "boundary_nodes": 365,
+      "positive_positive_edges": 427,
+      "negative_negative_edges": 749
+    }
+  },
+  "training_homophily": {
+    "observed": 0.8789687579375158,
+    "within_block_permutation_mean": 0.7858940817881636,
+    "within_block_permutation_95_percent_band": [
+      0.7799085598171196,
+      0.7917195834391669
+    ],
+    "observed_minus_null_mean": 0.09307467614935228,
+    "interpretation": "Descriptive clustering relative to shuffled within-block labels, not evidence of causal graph utility or a calibrated spatial hypothesis test."
+  },
+  "validation_slices": {
+    "boundary": {
+      "nodes": 365,
+      "positives": 184,
+      "prevalence": 0.5041095890410959,
+      "models": {
+        "mlp": {
+          "AP": 0.736333347114958,
+          "Brier_uncalibrated": 0.22093592957239633
+        },
+        "gcn": {
+          "AP": 0.6384221622869706,
+          "Brier_uncalibrated": 0.23899381849724466
+        }
+      },
+      "GCN_minus_MLP_Brier": 0.01805788892484833
+    },
+    "interior_with_neighbours": {
+      "nodes": 460,
+      "positives": 123,
+      "prevalence": 0.2673913043478261,
+      "models": {
+        "mlp": {
+          "AP": 0.9691052399616601,
+          "Brier_uncalibrated": 0.12686806899760347
+        },
+        "gcn": {
+          "AP": 0.9704764732108275,
+          "Brier_uncalibrated": 0.14146581145696152
+        }
+      },
+      "GCN_minus_MLP_Brier": 0.014597742459358048
+    },
+    "isolated": {
+      "nodes": 0,
+      "positives": 0,
+      "prevalence": null,
+      "models": {}
+    }
+  },
+  "source_prediction_hashes": {
+    "mlp__terrain_insar__2026_validation.npy": "4f5e50cace739947d0cb46ca8c1eacb0da32bf4048224215f54f8dc99378ba9b",
+    "mlp__terrain_insar__2027_validation.npy": "cc700fc05b6a49ce3fd70fafec797b6a6c8cadccf14919b9844b5eed37beed4c",
+    "mlp__terrain_insar__2028_validation.npy": "bc9b0af38b50890f40f14a86c95dc5ca31813399c905246adff16d3a7e383bac",
+    "gcn__terrain_insar__2026_validation.npy": "5b89bc4f65375b46d1499517750e8a9c2234524296d9380c482dbd79d327ef6f",
+    "gcn__terrain_insar__2027_validation.npy": "0376816f3fa100e290b3be1f936f5df04ee86115d14f40d3044fed9582af99c6",
+    "gcn__terrain_insar__2028_validation.npy": "73811a3a1caf943dc135161a196315272960bc3d71dea7d818ac0485c4fcecae"
+  },
+  "script_sha256": "252c84b433d685df3a60368d407a4d331fbecb409589a3a19cdd9ec16657b43c",
+  "config_sha256": "c856c3684b1fbf7d291c978589145b04bc1342c7aae4f2c725b79d551ae3638b",
+  "cohort_sha256": "6af0a5775abacc18c035bcf0d07a471b6874c21a010f07fb8df7c29953be0eed",
+  "models_fitted": 0,
+  "test_predictions_scored": false,
+  "primary_artifacts_unchanged": true
+}

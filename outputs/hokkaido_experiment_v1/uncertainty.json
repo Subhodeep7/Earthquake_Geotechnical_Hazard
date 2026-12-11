@@ -1,0 +1,93 @@
+{
+  "unit": "spatial block",
+  "blocks": 7,
+  "valid_replicates": 1000,
+  "interpretation": "Descriptive percentile intervals; only seven held-out blocks, spatial dependence and one earthquake limit inference.",
+  "ap_95_percent_interval": {
+    "logistic__terrain": [
+      0.2495660083825298,
+      0.8688439684350842
+    ],
+    "random_forest__terrain": [
+      0.2561367746161796,
+      0.8880468349759988
+    ],
+    "mlp__terrain": [
+      0.2769765523665199,
+      0.8726967720339307
+    ],
+    "gcn__terrain": [
+      0.2556428492474402,
+      0.881985411177472
+    ],
+    "logistic__terrain_availability": [
+      0.4827765883272899,
+      0.9257338154503727
+    ],
+    "random_forest__terrain_availability": [
+      0.642807627964763,
+      0.926097311433118
+    ],
+    "mlp__terrain_availability": [
+      0.3762698782463636,
+      0.9113487411075791
+    ],
+    "gcn__terrain_availability": [
+      0.2850282148113624,
+      0.9124457483234075
+    ],
+    "logistic__terrain_insar": [
+      0.4519584443580518,
+      0.9199694706207017
+    ],
+    "random_forest__terrain_insar": [
+      0.6193212679301229,
+      0.9227919767727921
+    ],
+    "mlp__terrain_insar": [
+      0.5353208398816468,
+      0.9260213493397816
+    ],
+    "gcn__terrain_insar": [
+      0.5089181663561535,
+      0.9368569680033125
+    ]
+  },
+  "paired_ap_differences": {
+    "gcn__terrain_insar minus mlp__terrain_insar": {
+      "difference": 0.0023296980363087805,
+      "interval": [
+        -0.05442203446015814,
+        0.015727388172365908
+      ]
+    },
+    "logistic__terrain_insar minus logistic__terrain_availability": {
+      "difference": -0.015060190124189687,
+      "interval": [
+        -0.07935839280987739,
+        0.04003584911461485
+      ]
+    },
+    "random_forest__terrain_insar minus random_forest__terrain_availability": {
+      "difference": 0.01579158331147479,
+      "interval": [
+        -0.026327037089865047,
+        0.04013294546401157
+      ]
+    },
+    "mlp__terrain_insar minus mlp__terrain_availability": {
+      "difference": 0.09092539965385826,
+      "interval": [
+        0.007982858053929877,
+        0.22395476460388555
+      ]
+    },
+    "gcn__terrain_insar minus gcn__terrain_availability": {
+      "difference": 0.15230788862179068,
+      "interval": [
+        -0.0032412548345613548,
+        0.30479939174672765
+      ]
+    }
+  }
+}

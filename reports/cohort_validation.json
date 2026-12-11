@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "Frozen artifact/config hashes",
+    "All four rasters use identical projected grids",
+    "No edges, blocks, or source landslide polygons cross splits",
+    "Reciprocal nearest-cell graph edges",
+    "At least 600 m between cell boundaries across splits",
+    "Coherence bounds and phase conversion with missing masks"
+  ],
+  "nearest_centers": {
+    "train_to_validation_nearest_centers_m": 900.0,
+    "train_to_test_nearest_centers_m": 900.0,
+    "validation_to_test_nearest_centers_m": 900.0
+  },
+  "minimum_class_count_passed": true,
+  "does_not_establish": [
+    "Predictive accuracy",
+    "Independent event generalization",
+    "Reliable displacement on failed ground"
+  ]
+}

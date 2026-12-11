@@ -1,0 +1,168 @@
+{
+  "records": [
+    {
+      "track": "018",
+      "sha256": "ed4997e09758e32a80fd20fbb76d42ab410151ed3fc0fb11b909361c214ceff4",
+      "crs": "None",
+      "bounds": [
+        141.46525,
+        42.3854,
+        142.42675,
+        43.585
+      ],
+      "transform": [
+        0.0005000000000000066,
+        0.0,
+        141.46525,
+        0.0,
+        -0.0004000000000000016,
+        43.585,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": "nan",
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS/CF-1.0",
+        "NC_GLOBAL#GMT_version": "4.5.12 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd_v4 -R141.465500000000/142.426500000000/42.385600000000/43.584800000000 -I1923+/2999+ insarF.pha -GinsarF.grd -ZTLf",
+        "NC_GLOBAL#title": "insarF.grd",
+        "x#actual_range": "{141.4655,142.4265}",
+        "x#long_name": "x",
+        "y#actual_range": "{42.3856,43.5848}",
+        "y#long_name": "y",
+        "z#_FillValue": "-nan",
+        "z#actual_range": "{-16.69063186645508,14.5847806930542}",
+        "z#long_name": "z"
+      },
+      "band_tags": {
+        "_FillValue": "-nan",
+        "actual_range": "{-16.69063186645508,14.5847806930542}",
+        "long_name": "z",
+        "NETCDF_VARNAME": "z"
+      },
+      "pixels": 5767077,
+      "finite_pixels": 5767077,
+      "exact_zero_pixels": 2502558,
+      "nonfinite_pixels": 0,
+      "nonzero_range_source_cm": [
+        -16.690631866455078,
+        14.5847806930542
+      ]
+    },
+    {
+      "track": "116",
+      "sha256": "02b4fa9ed9e521836520ca742de9004a8f1ef755f71fa44f0047f69e53d6d0ed",
+      "crs": "None",
+      "bounds": [
+        140.99325000000002,
+        42.2094,
+        142.29825,
+        43.5746
+      ],
+      "transform": [
+        0.0004999999999999962,
+        0.0,
+        140.99325000000002,
+        0.0,
+        -0.00039999999999999866,
+        43.5746,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": "nan",
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS/CF-1.0",
+        "NC_GLOBAL#GMT_version": "4.5.12 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd_v4 -R140.993500000000/142.298000000000/42.209600000000/43.574400000000 -I2610+/3413+ insarF.pha -GinsarF.grd -ZTLf",
+        "NC_GLOBAL#title": "insarF.grd",
+        "x#actual_range": "{140.9935,142.298}",
+        "x#long_name": "x",
+        "y#actual_range": "{42.2096,43.5744}",
+        "y#long_name": "y",
+        "z#_FillValue": "-nan",
+        "z#actual_range": "{-23.22799301147461,14.60165309906006}",
+        "z#long_name": "z"
+      },
+      "band_tags": {
+        "_FillValue": "-nan",
+        "actual_range": "{-23.22799301147461,14.60165309906006}",
+        "long_name": "z",
+        "NETCDF_VARNAME": "z"
+      },
+      "pixels": 8907930,
+      "finite_pixels": 8907930,
+      "exact_zero_pixels": 5655430,
+      "nonfinite_pixels": 0,
+      "nonzero_range_source_cm": [
+        -23.22799301147461,
+        14.601653099060059
+      ]
+    },
+    {
+      "track": "122",
+      "sha256": "b3c42cd8afc88b060e32caacada671e61afe6efd44401721f517c8580c983c9c",
+      "crs": "None",
+      "bounds": [
+        141.6834375,
+        42.16175,
+        142.4778125,
+        43.36475
+      ],
+      "transform": [
+        0.000624999999999991,
+        0.0,
+        141.6834375,
+        0.0,
+        -0.0005000000000000002,
+        43.36475,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nodata": "nan",
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS/CF-1.0",
+        "NC_GLOBAL#GMT_version": "4.5.12 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd_v4 -R141.683750000000/142.477500000000/42.162000000000/43.364500000000 -I1271+/2406+ insarF.pha -GinsarF.grd -ZTLf",
+        "NC_GLOBAL#title": "insarF.grd",
+        "x#actual_range": "{141.68375,142.4775}",
+        "x#long_name": "x",
+        "y#actual_range": "{42.162,43.3645}",
+        "y#long_name": "y",
+        "z#_FillValue": "-nan",
+        "z#actual_range": "{-16.00809288024902,12.0896520614624}",
+        "z#long_name": "z"
+      },
+      "band_tags": {
+        "_FillValue": "-nan",
+        "actual_range": "{-16.00809288024902,12.0896520614624}",
+        "long_name": "z",
+        "NETCDF_VARNAME": "z"
+      },
+      "pixels": 3058026,
+      "finite_pixels": 3058026,
+      "exact_zero_pixels": 1647661,
+      "nonfinite_pixels": 0,
+      "nonzero_range_source_cm": [
+        -16.008092880249023,
+        12.089652061462402
+      ]
+    }
+  ],
+  "documented_units": "cm, official GSI download page",
+  "source_page": "https://research-opendata.gsi.go.jp/tech_data/2025-008-C/download.html",
+  "publication_page": "https://research-opendata.gsi.go.jp/tech_data/2025-008-C/2025-008-C-lp.html",
+  "confirmed": [
+    "Provider identifies products as observed ALOS-2 LOS displacement.",
+    "Source raster CRS is absent.",
+    "Exact zeros and nonfinite pixels are counted separately."
+  ],
+  "unresolved": [
+    "WGS84 is a processing assumption, not explicit CRS metadata.",
+    "Exact-zero-to-missing semantics are not confirmed by the consulted provider pages.",
+    "No pixel coherence/uncertainty raster provided."
+  ],
+  "decision": "Preserve original benchmark and disclose assumptions. Numerical patterns do not prove missing-data semantics. Provider inquiry requires user authorization before sending."
+}

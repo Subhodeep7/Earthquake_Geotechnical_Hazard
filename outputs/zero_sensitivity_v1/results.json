@@ -1,0 +1,14 @@
+{
+  "status": "Exploratory development-only zero-encoding sensitivity",
+  "training_cells": 4295,
+  "validation_cells": 825,
+  "alternative_mean_seed_AP": 0.8076479388193795,
+  "alternative_ensemble_AP": 0.8072086213048588,
+  "baseline_ensemble_AP": 0.8299092186379892,
+  "alternative_ensemble_ROC_AUC": 0.8767308490435525,
+  "mean_absolute_validation_score_change": 0.06262691812444658,
+  "score_rank_correlation": 0.9639292926918402,
+  "test_evaluated": false,
+  "baseline_policy_changed": false,
+  "interpretation": "Neither convention is confirmed by this comparison. Do not select raster semantics using label-based performance."
+}

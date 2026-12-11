@@ -1,0 +1,16 @@
+{
+  "building_records": 1317,
+  "positive_area_overlap_records": 1317,
+  "over_half_footprint_overlap_records": 1221,
+  "building_source_sha256": "2b829142473d031d1fbdbd6660ebc27bf507000012d28559d891afc14d86d7f1",
+  "domain_source_sha256": "bc6495ca1ead47bc05c1dec7a8d383b3c5e63071f3f14e2bbed62d42faaa1d74",
+  "area_crs": "EPSG:32750",
+  "hazard_reference": "Ian Watkinson (2019), https://doi.org/10.17637/rh.9205184.v1, CC BY 4.0",
+  "infrastructure_source": "NITCON local xBD pre-event footprint assets; preserve original xBD data terms",
+  "limitations": [
+    "No Hokkaido model is applied to Palu. This is a separate observed-domain exposure demonstration.",
+    "Records are not certified unique physical buildings; clipped or partly overlapping records remain possible.",
+    "Domain boundaries describe morphology, not exhaustive failure labels or structural damage.",
+    "Footprint/domain registration accuracy is unverified. Small boundary intersections need manual review."
+  ]
+}

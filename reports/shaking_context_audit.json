@@ -1,0 +1,39 @@
+{
+  "status": "Descriptive training-partition context only; not an adjusted model or causal test",
+  "PGA_pctg_range_all_cells": [
+    14.202085903059174,
+    82.69682784514322
+  ],
+  "MMI_range_all_cells": [
+    6.506911023566899,
+    8.609332203839456
+  ],
+  "training_correlations": {
+    "los_018_mean_m": {
+      "training_cells": 3869,
+      "spearman_rho_with_PGA": -0.02592864991036348
+    },
+    "los_018_valid_fraction": {
+      "training_cells": 4295,
+      "spearman_rho_with_PGA": -0.1163028099220536
+    },
+    "los_116_mean_m": {
+      "training_cells": 3860,
+      "spearman_rho_with_PGA": -0.10968249492552415
+    },
+    "los_116_valid_fraction": {
+      "training_cells": 4295,
+      "spearman_rho_with_PGA": -0.09779737996941791
+    },
+    "los_122_mean_m": {
+      "training_cells": 3784,
+      "spearman_rho_with_PGA": 0.12050833897693651
+    },
+    "los_122_valid_fraction": {
+      "training_cells": 4295,
+      "spearman_rho_with_PGA": -0.10145377775937386
+    }
+  },
+  "test_labels_used": false,
+  "model_or_threshold_changes": false
+}

@@ -1,0 +1,512 @@
+{
+  "status": "Exploratory post-hoc slices, no tuning or model reselection",
+  "subgroups": {
+    "label_lidar_0": {
+      "n": 314,
+      "positive": 0,
+      "prevalence": 0.0,
+      "models": {}
+    },
+    "label_lidar_1": {
+      "n": 1039,
+      "positive": 498,
+      "prevalence": 0.4793070259865255,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.6489595293786017,
+          "ROC_AUC": 0.7115300388244289
+        },
+        "random_forest__terrain": {
+          "AP": 0.6609711784396557,
+          "ROC_AUC": 0.710149284754545
+        },
+        "mlp__terrain": {
+          "AP": 0.664857702934667,
+          "ROC_AUC": 0.7045965748390975
+        },
+        "gcn__terrain": {
+          "AP": 0.6756310782210684,
+          "ROC_AUC": 0.7100193750974322
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.8475475953316116,
+          "ROC_AUC": 0.8426125945556717
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.8755622788414729,
+          "ROC_AUC": 0.872770193528272
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.8028001211098916,
+          "ROC_AUC": 0.8213630863565167
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.759673781712188,
+          "ROC_AUC": 0.8163856906368542
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.8344526920829791,
+          "ROC_AUC": 0.857091953767009
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.8910219064763364,
+          "ROC_AUC": 0.9026345678462463
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.8661354770736213,
+          "ROC_AUC": 0.8715750246828349
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.8683038082267733,
+          "ROC_AUC": 0.8694296594882301
+        }
+      }
+    },
+    "all_tracks_over_90_percent_available": {
+      "n": 545,
+      "positive": 46,
+      "prevalence": 0.08440366972477065,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.196264297089612,
+          "ROC_AUC": 0.7511109174871482
+        },
+        "random_forest__terrain": {
+          "AP": 0.1786168565187205,
+          "ROC_AUC": 0.7440968894310359
+        },
+        "mlp__terrain": {
+          "AP": 0.17916584016869097,
+          "ROC_AUC": 0.7536812755946676
+        },
+        "gcn__terrain": {
+          "AP": 0.2503584044375938,
+          "ROC_AUC": 0.7748104905463101
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.1860903637247778,
+          "ROC_AUC": 0.7331619761261654
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.164437039195709,
+          "ROC_AUC": 0.7477563823298772
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.15579080320409322,
+          "ROC_AUC": 0.7375620806831054
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.26446745274770617,
+          "ROC_AUC": 0.7768580639539949
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.31158471570971297,
+          "ROC_AUC": 0.7904504661496906
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.3751264807037561,
+          "ROC_AUC": 0.851790537596933
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.306935339155176,
+          "ROC_AUC": 0.8279167029711597
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.3293418907825778,
+          "ROC_AUC": 0.8288751415875228
+        }
+      }
+    },
+    "some_track_under_50_percent_available": {
+      "n": 551,
+      "positive": 368,
+      "prevalence": 0.6678765880217786,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.9037009484852241,
+          "ROC_AUC": 0.8748663578047042
+        },
+        "random_forest__terrain": {
+          "AP": 0.9198840432822261,
+          "ROC_AUC": 0.8907846281777144
+        },
+        "mlp__terrain": {
+          "AP": 0.9145388888392685,
+          "ROC_AUC": 0.88330066524115
+        },
+        "gcn__terrain": {
+          "AP": 0.902307719476785,
+          "ROC_AUC": 0.8657935376574007
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.8997252649397799,
+          "ROC_AUC": 0.8302001663102876
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.9432121795255568,
+          "ROC_AUC": 0.9187009978617248
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.8135684415078676,
+          "ROC_AUC": 0.7191138037538607
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.7328713362727841,
+          "ROC_AUC": 0.6800754335946779
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.8590398917324917,
+          "ROC_AUC": 0.7818068424803992
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.9406125436329682,
+          "ROC_AUC": 0.9226657163221668
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.9079911686093954,
+          "ROC_AUC": 0.8477963886909006
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.9174971024197096,
+          "ROC_AUC": 0.8483309574720836
+        }
+      }
+    },
+    "block_114_943": {
+      "n": 104,
+      "positive": 0,
+      "prevalence": 0.0,
+      "models": {}
+    },
+    "block_114_945": {
+      "n": 244,
+      "positive": 9,
+      "prevalence": 0.036885245901639344,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.11280218435448272,
+          "ROC_AUC": 0.5796690307328605
+        },
+        "random_forest__terrain": {
+          "AP": 0.2756420026780735,
+          "ROC_AUC": 0.7560283687943262
+        },
+        "mlp__terrain": {
+          "AP": 0.34634550311109785,
+          "ROC_AUC": 0.7073286052009456
+        },
+        "gcn__terrain": {
+          "AP": 0.09539696158408861,
+          "ROC_AUC": 0.6146572104018913
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.055976336781805795,
+          "ROC_AUC": 0.6212765957446809
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.2830259731666491,
+          "ROC_AUC": 0.8156028368794326
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.0602511590255352,
+          "ROC_AUC": 0.6534278959810875
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.05717114705547799,
+          "ROC_AUC": 0.675177304964539
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.0699462810228515,
+          "ROC_AUC": 0.6685579196217495
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.21872935706269037,
+          "ROC_AUC": 0.8160756501182034
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.061769785421318585,
+          "ROC_AUC": 0.6430260047281324
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.049686622731680445,
+          "ROC_AUC": 0.6250591016548463
+        }
+      }
+    },
+    "block_114_947": {
+      "n": 253,
+      "positive": 76,
+      "prevalence": 0.30039525691699603,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.5934638139321705,
+          "ROC_AUC": 0.7589949449895926
+        },
+        "random_forest__terrain": {
+          "AP": 0.5237586431177228,
+          "ROC_AUC": 0.7388492417484389
+        },
+        "mlp__terrain": {
+          "AP": 0.5353396683684819,
+          "ROC_AUC": 0.7433838834374071
+        },
+        "gcn__terrain": {
+          "AP": 0.564627185374139,
+          "ROC_AUC": 0.7444989592625632
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.8200038608566909,
+          "ROC_AUC": 0.8453018138566757
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.848581739099494,
+          "ROC_AUC": 0.8748884924174845
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.8413460383658742,
+          "ROC_AUC": 0.8612845673505798
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.8502106175140707,
+          "ROC_AUC": 0.8742194469223907
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.7983237125400496,
+          "ROC_AUC": 0.8736247398156408
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.8713656531229851,
+          "ROC_AUC": 0.8983794231341065
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.8466857627345385,
+          "ROC_AUC": 0.8809099018733275
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.8572269505733151,
+          "ROC_AUC": 0.891911983348201
+        }
+      }
+    },
+    "block_116_946": {
+      "n": 230,
+      "positive": 200,
+      "prevalence": 0.8695652173913043,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.909520810559723,
+          "ROC_AUC": 0.6286666666666667
+        },
+        "random_forest__terrain": {
+          "AP": 0.934687909746599,
+          "ROC_AUC": 0.6765
+        },
+        "mlp__terrain": {
+          "AP": 0.9197229039881363,
+          "ROC_AUC": 0.6408333333333331
+        },
+        "gcn__terrain": {
+          "AP": 0.9212649119627924,
+          "ROC_AUC": 0.6461666666666667
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.9424808704522387,
+          "ROC_AUC": 0.7406666666666668
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.938377044409501,
+          "ROC_AUC": 0.7525
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.924308386325965,
+          "ROC_AUC": 0.7161666666666667
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.9236667702392479,
+          "ROC_AUC": 0.7211666666666666
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.9304684988093691,
+          "ROC_AUC": 0.7294999999999999
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.9235966973241577,
+          "ROC_AUC": 0.7563333333333332
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.941973763295148,
+          "ROC_AUC": 0.7583333333333333
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.9437416298921174,
+          "ROC_AUC": 0.743
+        }
+      }
+    },
+    "block_116_947": {
+      "n": 215,
+      "positive": 157,
+      "prevalence": 0.7302325581395349,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.8688325409868909,
+          "ROC_AUC": 0.7649901164067647
+        },
+        "random_forest__terrain": {
+          "AP": 0.8990302917791325,
+          "ROC_AUC": 0.800571052053591
+        },
+        "mlp__terrain": {
+          "AP": 0.8682528797278841,
+          "ROC_AUC": 0.747089830880738
+        },
+        "gcn__terrain": {
+          "AP": 0.8478180949404075,
+          "ROC_AUC": 0.7029431144300461
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.9430262018541498,
+          "ROC_AUC": 0.9019327915660005
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.9367642969740654,
+          "ROC_AUC": 0.8795299802328135
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.9293136732339082,
+          "ROC_AUC": 0.8735998242916758
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.9294929352748525,
+          "ROC_AUC": 0.8703052932132659
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.9396496708821843,
+          "ROC_AUC": 0.8996266198111136
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.9302293657587227,
+          "ROC_AUC": 0.8837030529321327
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.9362278641255695,
+          "ROC_AUC": 0.8886448495497474
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.955061942204894,
+          "ROC_AUC": 0.8957830002196354
+        }
+      }
+    },
+    "block_117_945": {
+      "n": 239,
+      "positive": 53,
+      "prevalence": 0.2217573221757322,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.2374844689382103,
+          "ROC_AUC": 0.5522418340434165
+        },
+        "random_forest__terrain": {
+          "AP": 0.26554106153092183,
+          "ROC_AUC": 0.5918036112801786
+        },
+        "mlp__terrain": {
+          "AP": 0.29076911944695777,
+          "ROC_AUC": 0.6319740312436599
+        },
+        "gcn__terrain": {
+          "AP": 0.2555784714449597,
+          "ROC_AUC": 0.5693852708460134
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.5030861242171338,
+          "ROC_AUC": 0.7106918238993711
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.5434088228252437,
+          "ROC_AUC": 0.7621221343071617
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.5368254113500847,
+          "ROC_AUC": 0.7637451815784135
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.5031810028482229,
+          "ROC_AUC": 0.7280381416108743
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.5928696017221302,
+          "ROC_AUC": 0.7977277338202475
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.4987197487401158,
+          "ROC_AUC": 0.8060458510854128
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.5809584066745932,
+          "ROC_AUC": 0.7787583688374925
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.5682599222086997,
+          "ROC_AUC": 0.780787177926557
+        }
+      }
+    },
+    "block_118_946": {
+      "n": 68,
+      "positive": 3,
+      "prevalence": 0.04411764705882353,
+      "models": {
+        "logistic__terrain": {
+          "AP": 0.16879319510898458,
+          "ROC_AUC": 0.8461538461538461
+        },
+        "random_forest__terrain": {
+          "AP": 0.10086531825662261,
+          "ROC_AUC": 0.7384615384615384
+        },
+        "mlp__terrain": {
+          "AP": 0.12474747474747475,
+          "ROC_AUC": 0.7948717948717949
+        },
+        "gcn__terrain": {
+          "AP": 0.28968253968253965,
+          "ROC_AUC": 0.917948717948718
+        },
+        "logistic__terrain_availability": {
+          "AP": 0.14714261773085302,
+          "ROC_AUC": 0.8307692307692307
+        },
+        "random_forest__terrain_availability": {
+          "AP": 0.18097643097643099,
+          "ROC_AUC": 0.8666666666666667
+        },
+        "mlp__terrain_availability": {
+          "AP": 0.16477272727272727,
+          "ROC_AUC": 0.8512820512820513
+        },
+        "gcn__terrain_availability": {
+          "AP": 0.4797979797979798,
+          "ROC_AUC": 0.9487179487179487
+        },
+        "logistic__terrain_insar": {
+          "AP": 0.2722222222222222,
+          "ROC_AUC": 0.8923076923076922
+        },
+        "random_forest__terrain_insar": {
+          "AP": 0.324390243902439,
+          "ROC_AUC": 0.7846153846153847
+        },
+        "mlp__terrain_insar": {
+          "AP": 0.4415204678362573,
+          "ROC_AUC": 0.9076923076923077
+        },
+        "gcn__terrain_insar": {
+          "AP": 0.33882783882783885,
+          "ROC_AUC": 0.9179487179487179
+        }
+      }
+    }
+  }
+}

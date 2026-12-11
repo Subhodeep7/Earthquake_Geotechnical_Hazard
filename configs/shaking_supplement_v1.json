@@ -1,0 +1,13 @@
+{
+  "status": "Exploratory development-only supplement; not independent validation",
+  "partition_policy": "Use original training for fitting and validation for reporting; never evaluate original test",
+  "model": "random_forest",
+  "hyperparameters": {"n_estimators":300,"max_depth":12,"min_samples_leaf":5,"max_features":"sqrt","class_weight":"balanced_subsample","n_jobs":2},
+  "seeds": [2026,2027,2028],
+  "shaking_features": ["MMI", "log1p_PGA_pctg", "log1p_PGV_cms"],
+  "feature_groups": ["terrain_shaking", "terrain_availability_shaking", "terrain_insar_shaking"],
+  "metrics": ["average_precision", "roc_auc"],
+  "no_hyperparameter_search": true,
+  "primary_model_selection_unchanged": true,
+  "interpretation": "Same-event validation has already informed earlier development; these are exploratory associations, not fresh confirmatory estimates"
+}

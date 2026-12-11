@@ -1,0 +1,498 @@
+{
+  "status": "Exploratory development-only diagnostic after primary evaluation; not fresh validation",
+  "policy": "Report every validation block; never use results to change primary selection, thresholds, features or test results. Single-class block AP/AUC are reported as null. Leave-one-block-out scoring is not leave-one-block-out model training.",
+  "validation_cells": 825,
+  "validation_blocks": 6,
+  "full_validation": {
+    "cells": 825,
+    "positive": 307,
+    "prevalence": 0.37212121212121213,
+    "models": {
+      "gcn__terrain_insar": {
+        "average_precision": 0.7738182428402361,
+        "roc_auc": 0.8373410637254286,
+        "brier_score_uncalibrated": 0.18461456608690496
+      },
+      "mlp__terrain_insar": {
+        "average_precision": 0.8344586633944262,
+        "roc_auc": 0.862412435702338,
+        "brier_score_uncalibrated": 0.16848597094887544
+      },
+      "random_forest__terrain": {
+        "average_precision": 0.4752608913347499,
+        "roc_auc": 0.6273502446140883,
+        "brier_score_uncalibrated": 0.25920178662551285
+      },
+      "random_forest__terrain_availability": {
+        "average_precision": 0.7263800747296272,
+        "roc_auc": 0.80316426244765,
+        "brier_score_uncalibrated": 0.17135578866199563
+      },
+      "random_forest__terrain_insar": {
+        "average_precision": 0.8299092186379892,
+        "roc_auc": 0.8861569806195213,
+        "brier_score_uncalibrated": 0.12758735258357565
+      }
+    }
+  },
+  "blocks": [
+    {
+      "block": "114_946",
+      "within_block": {
+        "cells": 240,
+        "positive": 79,
+        "prevalence": 0.32916666666666666,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.5373079279408556,
+            "roc_auc": 0.7806431323217233,
+            "brier_score_uncalibrated": 0.19191936967152895
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.7157198111282674,
+            "roc_auc": 0.8373299787719161,
+            "brier_score_uncalibrated": 0.16735293569164175
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.521886641101469,
+            "roc_auc": 0.767434546741096,
+            "brier_score_uncalibrated": 0.26158885733153414
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.7447750075360208,
+            "roc_auc": 0.8771916031134523,
+            "brier_score_uncalibrated": 0.1410143998171403
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.7852533565635286,
+            "roc_auc": 0.8867835521660508,
+            "brier_score_uncalibrated": 0.13192223236590447
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 585,
+        "positive": 228,
+        "prevalence": 0.38974358974358975,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.8326636660733112,
+            "roc_auc": 0.8782495454322079,
+            "brier_score_uncalibrated": 0.18161772359064896
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.8755958964997466,
+            "roc_auc": 0.8889994594328959,
+            "brier_score_uncalibrated": 0.16895080592620212
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.49554312759440566,
+            "roc_auc": 0.635252346552656,
+            "brier_score_uncalibrated": 0.2582224755666323
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.7219345887411405,
+            "roc_auc": 0.7782446311858077,
+            "brier_score_uncalibrated": 0.18380353793167983
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.8437534047947604,
+            "roc_auc": 0.8852892034006585,
+            "brier_score_uncalibrated": 0.12580894036518434
+          }
+        }
+      }
+    },
+    {
+      "block": "115_950",
+      "within_block": {
+        "cells": 39,
+        "positive": 0,
+        "prevalence": 0.0,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.10643151588270125
+          },
+          "mlp__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.09692807412499516
+          },
+          "random_forest__terrain": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.1802942773696459
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.06310323992672562
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.0018638952733283122
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 786,
+        "positive": 307,
+        "prevalence": 0.3905852417302799,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.7752416137950024,
+            "roc_auc": 0.8285924122595254,
+            "brier_score_uncalibrated": 0.1884938777382586
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.835958115361872,
+            "roc_auc": 0.8559294948079945,
+            "brier_score_uncalibrated": 0.17203655361570924
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.4887246359248458,
+            "roc_auc": 0.623210679142894,
+            "brier_score_uncalibrated": 0.2631170447183612
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.7306197878815885,
+            "roc_auc": 0.795277893004563,
+            "brier_score_uncalibrated": 0.17672709833206626
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.8305612837256694,
+            "roc_auc": 0.8790300095883796,
+            "brier_score_uncalibrated": 0.13382553939667954
+          }
+        }
+      }
+    },
+    {
+      "block": "116_949",
+      "within_block": {
+        "cells": 78,
+        "positive": 0,
+        "prevalence": 0.0,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.15651748274577224
+          },
+          "mlp__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.1465548147131905
+          },
+          "random_forest__terrain": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.30542621025684163
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.12323918431790479
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": null,
+            "roc_auc": null,
+            "brier_score_uncalibrated": 0.02755316868962467
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 747,
+        "positive": 307,
+        "prevalence": 0.4109772423025435,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.7813063531297989,
+            "roc_auc": 0.8299896357713947,
+            "brier_score_uncalibrated": 0.18754839808236462
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.8437110057339092,
+            "roc_auc": 0.8623482380811371,
+            "brier_score_uncalibrated": 0.17077597119838472
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.5255611865054755,
+            "roc_auc": 0.6463725199881553,
+            "brier_score_uncalibrated": 0.2543751399812777
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.7433178471089632,
+            "roc_auc": 0.8016804856381403,
+            "brier_score_uncalibrated": 0.17638001240876813
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.8349588376890815,
+            "roc_auc": 0.8791086763399467,
+            "brier_score_uncalibrated": 0.13803268905442997
+          }
+        }
+      }
+    },
+    {
+      "block": "117_947",
+      "within_block": {
+        "cells": 239,
+        "positive": 192,
+        "prevalence": 0.803347280334728,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.8981706250766385,
+            "roc_auc": 0.756427304964539,
+            "brier_score_uncalibrated": 0.17086938436595459
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.9427676346838648,
+            "roc_auc": 0.8065159574468085,
+            "brier_score_uncalibrated": 0.17089090089235737
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.8509771496623798,
+            "roc_auc": 0.589095744680851,
+            "brier_score_uncalibrated": 0.1951580505401238
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.8906787991981802,
+            "roc_auc": 0.6849512411347518,
+            "brier_score_uncalibrated": 0.21502765075959607
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.9093469123111106,
+            "roc_auc": 0.7621897163120568,
+            "brier_score_uncalibrated": 0.1414956009617631
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 586,
+        "positive": 115,
+        "prevalence": 0.1962457337883959,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.34172078097272135,
+            "roc_auc": 0.680790178159328,
+            "brier_score_uncalibrated": 0.19022053610620043
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.5364271408607607,
+            "roc_auc": 0.727277762392689,
+            "brier_score_uncalibrated": 0.16750512068182397
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.17627602538069825,
+            "roc_auc": 0.4585802640081234,
+            "brier_score_uncalibrated": 0.28532201345897357
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.4927479538516819,
+            "roc_auc": 0.7512231145573711,
+            "brier_score_uncalibrated": 0.15354422715802546
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.5862055771932903,
+            "roc_auc": 0.8013846579894767,
+            "brier_score_uncalibrated": 0.12191487585595315
+          }
+        }
+      }
+    },
+    {
+      "block": "117_948",
+      "within_block": {
+        "cells": 129,
+        "positive": 20,
+        "prevalence": 0.15503875968992248,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.3656908556352962,
+            "roc_auc": 0.6307339449541285,
+            "brier_score_uncalibrated": 0.2505154707307837
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.33196879119023737,
+            "roc_auc": 0.6389908256880734,
+            "brier_score_uncalibrated": 0.20425417080652133
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.22364265976556624,
+            "roc_auc": 0.6495412844036698,
+            "brier_score_uncalibrated": 0.32842502252288525
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.22987579175267525,
+            "roc_auc": 0.6211009174311927,
+            "brier_score_uncalibrated": 0.20465482806323224
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.23621003531370677,
+            "roc_auc": 0.6261467889908257,
+            "brier_score_uncalibrated": 0.17508121267706142
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 696,
+        "positive": 287,
+        "prevalence": 0.41235632183908044,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.8180659398739003,
+            "roc_auc": 0.8658834754606715,
+            "brier_score_uncalibrated": 0.1724001742779102
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.861896448562254,
+            "roc_auc": 0.8776228244294318,
+            "brier_score_uncalibrated": 0.16185652011319113
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.5642720461240983,
+            "roc_auc": 0.6680439245887394,
+            "brier_score_uncalibrated": 0.246371617903155
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.782536387231515,
+            "roc_auc": 0.8340304814155372,
+            "brier_score_uncalibrated": 0.16518398394538708
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.863756724710513,
+            "roc_auc": 0.9055655418587018,
+            "brier_score_uncalibrated": 0.11878461127314509
+          }
+        }
+      }
+    },
+    {
+      "block": "118_943",
+      "within_block": {
+        "cells": 100,
+        "positive": 16,
+        "prevalence": 0.16,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.13384277656017385,
+            "roc_auc": 0.4010416666666667,
+            "brier_score_uncalibrated": 0.16732896939199818
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.1410667663443222,
+            "roc_auc": 0.415922619047619,
+            "brier_score_uncalibrated": 0.164330376810099
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.21222958635249972,
+            "roc_auc": 0.5818452380952381,
+            "brier_score_uncalibrated": 0.31195825004488265
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.17978106923534748,
+            "roc_auc": 0.5587797619047619,
+            "brier_score_uncalibrated": 0.17659305604393402
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.2792823513505731,
+            "roc_auc": 0.6011904761904763,
+            "brier_score_uncalibrated": 0.14973465974980008
+          }
+        }
+      },
+      "remaining_blocks": {
+        "cells": 725,
+        "positive": 291,
+        "prevalence": 0.4013793103448276,
+        "models": {
+          "gcn__terrain_insar": {
+            "average_precision": 0.7940286538519805,
+            "roc_auc": 0.8499374475430345,
+            "brier_score_uncalibrated": 0.1869987863206852
+          },
+          "mlp__terrain_insar": {
+            "average_precision": 0.8580046401108752,
+            "roc_auc": 0.8815858235545632,
+            "brier_score_uncalibrated": 0.16905915634732738
+          },
+          "random_forest__terrain": {
+            "average_precision": 0.5260454506261889,
+            "roc_auc": 0.6525646507355853,
+            "brier_score_uncalibrated": 0.2519250330504274
+          },
+          "random_forest__terrain_availability": {
+            "average_precision": 0.7552084506082906,
+            "roc_auc": 0.8168479896115413,
+            "brier_score_uncalibrated": 0.17063340695414203
+          },
+          "random_forest__terrain_insar": {
+            "average_precision": 0.8510924236148325,
+            "roc_auc": 0.9045560359161956,
+            "brier_score_uncalibrated": 0.1245325515951309
+          }
+        }
+      }
+    }
+  ],
+  "contrasts": {
+    "gcn__terrain_insar minus mlp__terrain_insar": {
+      "pooled_AP_difference": -0.060640420554190055,
+      "leave_one_block_out_AP_difference_range": [
+        -0.19470635988803936,
+        -0.04293223042643535
+      ],
+      "positive_differences": 0,
+      "negative_differences": 6,
+      "zero_differences": 0
+    },
+    "random_forest__terrain_insar minus random_forest__terrain_availability": {
+      "pooled_AP_difference": 0.10352914390836199,
+      "leave_one_block_out_AP_difference_range": [
+        0.08122033747899804,
+        0.12181881605361988
+      ],
+      "positive_differences": 6,
+      "negative_differences": 0,
+      "zero_differences": 0
+    },
+    "random_forest__terrain_insar minus random_forest__terrain": {
+      "pooled_AP_difference": 0.35464832730323925,
+      "leave_one_block_out_AP_difference_range": [
+        0.2994846785864147,
+        0.409929551812592
+      ],
+      "positive_differences": 6,
+      "negative_differences": 0,
+      "zero_differences": 0
+    }
+  },
+  "source_prediction_hashes": {
+    "gcn__terrain_insar__2026_validation.npy": "5b89bc4f65375b46d1499517750e8a9c2234524296d9380c482dbd79d327ef6f",
+    "gcn__terrain_insar__2027_validation.npy": "0376816f3fa100e290b3be1f936f5df04ee86115d14f40d3044fed9582af99c6",
+    "gcn__terrain_insar__2028_validation.npy": "73811a3a1caf943dc135161a196315272960bc3d71dea7d818ac0485c4fcecae",
+    "mlp__terrain_insar__2026_validation.npy": "4f5e50cace739947d0cb46ca8c1eacb0da32bf4048224215f54f8dc99378ba9b",
+    "mlp__terrain_insar__2027_validation.npy": "cc700fc05b6a49ce3fd70fafec797b6a6c8cadccf14919b9844b5eed37beed4c",
+    "mlp__terrain_insar__2028_validation.npy": "bc9b0af38b50890f40f14a86c95dc5ca31813399c905246adff16d3a7e383bac",
+    "random_forest__terrain__2026_validation.npy": "9c708fb14c8355f426aa86e9da82b766780105c3a2f3dc107609408d0cba4017",
+    "random_forest__terrain__2027_validation.npy": "aee60f666ec287b70088b9df83fca529d660777053ff9de21893460053813eb7",
+    "random_forest__terrain__2028_validation.npy": "51810adece76fa7d6308365831c36ad01b45bfd7460b88e2fe36c015d7f520df",
+    "random_forest__terrain_availability__2026_validation.npy": "e3a5f224faa93edb4336d5d56a2ca889094155619b02aff21cd6e7f5d188f46c",
+    "random_forest__terrain_availability__2027_validation.npy": "088d0f06a3531d57edefcfe56c7019b227509078b0992633a119340b45ec9460",
+    "random_forest__terrain_availability__2028_validation.npy": "abc3983b2628458dba3c1d16bdb6dc43a30385d7ed0fec07e8886d3217039098",
+    "random_forest__terrain_insar__2026_validation.npy": "3c14f1e68679b9911037641494ccca766906b979d509a53586af597ed2062897",
+    "random_forest__terrain_insar__2027_validation.npy": "c1dcb0c3665208ddbe23643e77c2100634a6955d532f2cd49d021a0915df4c12",
+    "random_forest__terrain_insar__2028_validation.npy": "83ee77b5f81b91d1598087d69749b1e92319a934d0ac384a412c1ed6f6f54549"
+  },
+  "config_sha256": "debb4707fdbf2570f83943ba4193f34564c6e28bb20607a775de21b4de745343",
+  "script_sha256": "7b68c021c57f06c712db4b8d831f53efc1c3d864394ec69701865450ac36f151",
+  "cohort_sha256": "6af0a5775abacc18c035bcf0d07a471b6874c21a010f07fb8df7c29953be0eed",
+  "primary_artifacts_unchanged": true,
+  "models_refitted": 0,
+  "test_predictions_scored": false,
+  "limitations": "Previously used validation data; descriptive influence analysis, not independent replication or confidence intervals. AP depends on prevalence. Brier scores are uncalibrated."
+}

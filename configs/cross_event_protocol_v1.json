@@ -1,0 +1,33 @@
+{
+  "status": "prospective; not executed; target-event inputs not yet acquired",
+  "training_event": "2018 Hokkaido Eastern Iburi",
+  "external_test_candidate": "2016 Kumamoto",
+  "target": "OR of GSI slope-failure and landslide mesh existence",
+  "development_partition": "Original Hokkaido train and validation partitions only; original test is not used for tuning",
+  "external_test_policy": "All eligible surveyed Kumamoto meshes, evaluated once after development lock; no refitting or threshold adjustment using Kumamoto labels",
+  "eligibility": {
+    "independent_inventory_with_surveyed_negatives": true,
+    "observed_event_spanning_LOS_products": true,
+    "source_units_CRS_and_missingness_documented": true,
+    "event_spanning_pair_maximum_days": 60,
+    "minimum_tracks": 2,
+    "minimum_positive_and_negative_cells": 100,
+    "minimum_fraction_of_positive_cells_with_half_valid_track": 0.6,
+    "note": "Feasibility gates only; no test model scores may be inspected before locking. Failure of a gate means report infeasible, not silently relax it."
+  },
+  "candidate_features": {
+    "terrain": "Same 30 summaries; latest available pre-event land-cover epoch",
+    "radar_availability": ["mean_track_valid_fraction", "minimum_track_valid_fraction", "maximum_track_valid_fraction"],
+    "radar_magnitude": ["median_across_tracks_of_cell_mean_absolute_LOS_m", "median_across_tracks_of_cell_LOS_std_m", "median_across_tracks_of_cell_LOS_p90_minus_p10_m"],
+    "shaking": ["MMI", "log1p_PGA_pctg", "log1p_PGV_cms"],
+    "caveat": "Pooled magnitudes are not a 3-D displacement estimate or invariant to look geometry; orbit metadata and track count must be reported. Recompute absolute-LOS features from source pixels, not absolute signed cell means."
+  },
+  "predeclared_comparisons": ["terrain plus shaking", "terrain plus shaking plus availability", "terrain plus shaking plus availability plus radar magnitude"],
+  "model_families": ["random_forest", "mlp", "gcn"],
+  "hyperparameters": "Reuse original fixed experiment settings; no architecture search",
+  "seeds": [2026, 2027, 2028],
+  "selection": "Mean Hokkaido validation AP across seeds; threshold from ensemble validation F1",
+  "metrics": ["AP", "ROC_AUC", "precision", "recall", "F1", "Brier_uncalibrated", "recall_at_top_10_percent"],
+  "uncertainty": "1000 paired 5-km spatial-block bootstrap replicates; report sample count, prevalence and limitations",
+  "infrastructure": "Exposure overlay only; no road damage labels; do not train against model-generated road labels"
+}

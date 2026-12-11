@@ -1,0 +1,337 @@
+{
+  "config_sha256": "d567cb5373e729822a90841ca7c605ba804fa208df8effd42e51aef05670a620",
+  "cohort_sha256": "6af0a5775abacc18c035bcf0d07a471b6874c21a010f07fb8df7c29953be0eed",
+  "runner_sha256": "b3ba79d7d66d5dad20d1998f089490331f39973acb7d804ea1401ccc62def596",
+  "models_code_sha256": "2d8e547ce28d0924a490970d3125d25c5b89669f264a1b3bd1f7a4f897f302ec",
+  "selection_rule": "mean validation average precision across predeclared seeds",
+  "selected": "random_forest__terrain_insar",
+  "comparisons": {
+    "logistic__terrain": {
+      "runs": [
+        "logistic__terrain__2026"
+      ],
+      "mean_seed_validation_ap": 0.41789893852335147,
+      "ensemble_validation": {
+        "average_precision": 0.41789893852335147,
+        "roc_auc": 0.5783959855621094,
+        "precision": 0.41127922971114167,
+        "recall": 0.9739413680781759,
+        "f1": 0.5783365570599613,
+        "brier_score_uncalibrated": 0.2841990434024629,
+        "positive_recall_top_10_percent_cells": 0.10749185667752444,
+        "threshold": 0.034427259301033276,
+        "confusion_matrix_tn_fp_fn_tp": [
+          90,
+          428,
+          8,
+          299
+        ]
+      },
+      "threshold": 0.034427259301033276
+    },
+    "random_forest__terrain": {
+      "runs": [
+        "random_forest__terrain__2026",
+        "random_forest__terrain__2027",
+        "random_forest__terrain__2028"
+      ],
+      "mean_seed_validation_ap": 0.4749698217274371,
+      "ensemble_validation": {
+        "average_precision": 0.4752608913347499,
+        "roc_auc": 0.6273502446140883,
+        "precision": 0.4234620886981402,
+        "recall": 0.9641693811074918,
+        "f1": 0.588469184890656,
+        "brier_score_uncalibrated": 0.25920178662551285,
+        "positive_recall_top_10_percent_cells": 0.15309446254071662,
+        "threshold": 0.028859513393517767,
+        "confusion_matrix_tn_fp_fn_tp": [
+          115,
+          403,
+          11,
+          296
+        ]
+      },
+      "threshold": 0.028859513393517767
+    },
+    "mlp__terrain": {
+      "runs": [
+        "mlp__terrain__2026",
+        "mlp__terrain__2027",
+        "mlp__terrain__2028"
+      ],
+      "mean_seed_validation_ap": 0.45660224601506644,
+      "ensemble_validation": {
+        "average_precision": 0.4565638493858759,
+        "roc_auc": 0.6111327707418912,
+        "precision": 0.4149085794655415,
+        "recall": 0.9609120521172638,
+        "f1": 0.5795677799607073,
+        "brier_score_uncalibrated": 0.27305587337171516,
+        "positive_recall_top_10_percent_cells": 0.13355048859934854,
+        "threshold": 0.0028835178818553686,
+        "confusion_matrix_tn_fp_fn_tp": [
+          102,
+          416,
+          12,
+          295
+        ]
+      },
+      "threshold": 0.0028835178818553686
+    },
+    "gcn__terrain": {
+      "runs": [
+        "gcn__terrain__2026",
+        "gcn__terrain__2027",
+        "gcn__terrain__2028"
+      ],
+      "mean_seed_validation_ap": 0.42960388846441094,
+      "ensemble_validation": {
+        "average_precision": 0.4534912845696443,
+        "roc_auc": 0.5978896532642461,
+        "precision": 0.40745672436750996,
+        "recall": 0.996742671009772,
+        "f1": 0.5784499054820416,
+        "brier_score_uncalibrated": 0.25967304670421937,
+        "positive_recall_top_10_percent_cells": 0.13029315960912052,
+        "threshold": 0.1333884745836258,
+        "confusion_matrix_tn_fp_fn_tp": [
+          73,
+          445,
+          1,
+          306
+        ]
+      },
+      "threshold": 0.1333884745836258
+    },
+    "logistic__terrain_availability": {
+      "runs": [
+        "logistic__terrain_availability__2026"
+      ],
+      "mean_seed_validation_ap": 0.6591214276582871,
+      "ensemble_validation": {
+        "average_precision": 0.6591214276582871,
+        "roc_auc": 0.746003798121062,
+        "precision": 0.496309963099631,
+        "recall": 0.8762214983713354,
+        "f1": 0.6336866902237926,
+        "brier_score_uncalibrated": 0.19958711007907037,
+        "positive_recall_top_10_percent_cells": 0.2247557003257329,
+        "threshold": 0.3380604347769489,
+        "confusion_matrix_tn_fp_fn_tp": [
+          245,
+          273,
+          38,
+          269
+        ]
+      },
+      "threshold": 0.3380604347769489
+    },
+    "random_forest__terrain_availability": {
+      "runs": [
+        "random_forest__terrain_availability__2026",
+        "random_forest__terrain_availability__2027",
+        "random_forest__terrain_availability__2028"
+      ],
+      "mean_seed_validation_ap": 0.7253042169558278,
+      "ensemble_validation": {
+        "average_precision": 0.7263800747296272,
+        "roc_auc": 0.80316426244765,
+        "precision": 0.5346938775510204,
+        "recall": 0.8534201954397395,
+        "f1": 0.657465495608532,
+        "brier_score_uncalibrated": 0.17135578866199563,
+        "positive_recall_top_10_percent_cells": 0.23127035830618892,
+        "threshold": 0.33864095892772444,
+        "confusion_matrix_tn_fp_fn_tp": [
+          290,
+          228,
+          45,
+          262
+        ]
+      },
+      "threshold": 0.33864095892772444
+    },
+    "mlp__terrain_availability": {
+      "runs": [
+        "mlp__terrain_availability__2026",
+        "mlp__terrain_availability__2027",
+        "mlp__terrain_availability__2028"
+      ],
+      "mean_seed_validation_ap": 0.6954127715896462,
+      "ensemble_validation": {
+        "average_precision": 0.6977325976585876,
+        "roc_auc": 0.7721064480022134,
+        "precision": 0.5571776155717761,
+        "recall": 0.745928338762215,
+        "f1": 0.637883008356546,
+        "brier_score_uncalibrated": 0.18937012635396425,
+        "positive_recall_top_10_percent_cells": 0.23452768729641693,
+        "threshold": 0.37723278999328613,
+        "confusion_matrix_tn_fp_fn_tp": [
+          336,
+          182,
+          78,
+          229
+        ]
+      },
+      "threshold": 0.37723278999328613
+    },
+    "gcn__terrain_availability": {
+      "runs": [
+        "gcn__terrain_availability__2026",
+        "gcn__terrain_availability__2027",
+        "gcn__terrain_availability__2028"
+      ],
+      "mean_seed_validation_ap": 0.7231635961865529,
+      "ensemble_validation": {
+        "average_precision": 0.7305846425139398,
+        "roc_auc": 0.7839598556210934,
+        "precision": 0.6283987915407855,
+        "recall": 0.6775244299674267,
+        "f1": 0.6520376175548589,
+        "brier_score_uncalibrated": 0.17763208419027443,
+        "positive_recall_top_10_percent_cells": 0.24429967426710097,
+        "threshold": 0.38968560099601746,
+        "confusion_matrix_tn_fp_fn_tp": [
+          395,
+          123,
+          99,
+          208
+        ]
+      },
+      "threshold": 0.38968560099601746
+    },
+    "logistic__terrain_insar": {
+      "runs": [
+        "logistic__terrain_insar__2026"
+      ],
+      "mean_seed_validation_ap": 0.8028463336153207,
+      "ensemble_validation": {
+        "average_precision": 0.8028463336153207,
+        "roc_auc": 0.8570359563844907,
+        "precision": 0.7395498392282959,
+        "recall": 0.749185667752443,
+        "f1": 0.7443365695792881,
+        "brier_score_uncalibrated": 0.1479304674568731,
+        "positive_recall_top_10_percent_cells": 0.24104234527687296,
+        "threshold": 0.5283224543160514,
+        "confusion_matrix_tn_fp_fn_tp": [
+          437,
+          81,
+          77,
+          230
+        ]
+      },
+      "threshold": 0.5283224543160514
+    },
+    "random_forest__terrain_insar": {
+      "runs": [
+        "random_forest__terrain_insar__2026",
+        "random_forest__terrain_insar__2027",
+        "random_forest__terrain_insar__2028"
+      ],
+      "mean_seed_validation_ap": 0.8287831963737097,
+      "ensemble_validation": {
+        "average_precision": 0.8299092186379892,
+        "roc_auc": 0.8861569806195213,
+        "precision": 0.7382352941176471,
+        "recall": 0.8175895765472313,
+        "f1": 0.7758887171561051,
+        "brier_score_uncalibrated": 0.12758735258357565,
+        "positive_recall_top_10_percent_cells": 0.250814332247557,
+        "threshold": 0.3798831217195551,
+        "confusion_matrix_tn_fp_fn_tp": [
+          429,
+          89,
+          56,
+          251
+        ]
+      },
+      "threshold": 0.3798831217195551
+    },
+    "mlp__terrain_insar": {
+      "runs": [
+        "mlp__terrain_insar__2026",
+        "mlp__terrain_insar__2027",
+        "mlp__terrain_insar__2028"
+      ],
+      "mean_seed_validation_ap": 0.7892331646556996,
+      "ensemble_validation": {
+        "average_precision": 0.8344586633944262,
+        "roc_auc": 0.862412435702338,
+        "precision": 0.7876712328767124,
+        "recall": 0.749185667752443,
+        "f1": 0.7679465776293823,
+        "brier_score_uncalibrated": 0.16848597094887544,
+        "positive_recall_top_10_percent_cells": 0.26058631921824105,
+        "threshold": 0.5217007994651794,
+        "confusion_matrix_tn_fp_fn_tp": [
+          456,
+          62,
+          77,
+          230
+        ]
+      },
+      "threshold": 0.5217007994651794
+    },
+    "gcn__terrain_insar": {
+      "runs": [
+        "gcn__terrain_insar__2026",
+        "gcn__terrain_insar__2027",
+        "gcn__terrain_insar__2028"
+      ],
+      "mean_seed_validation_ap": 0.769902896656249,
+      "ensemble_validation": {
+        "average_precision": 0.7738182428402361,
+        "roc_auc": 0.8373410637254286,
+        "precision": 0.6095890410958904,
+        "recall": 0.8697068403908795,
+        "f1": 0.7167785234899329,
+        "brier_score_uncalibrated": 0.18461456608690496,
+        "positive_recall_top_10_percent_cells": 0.24429967426710097,
+        "threshold": 0.4179616868495941,
+        "confusion_matrix_tn_fp_fn_tp": [
+          347,
+          171,
+          40,
+          267
+        ]
+      },
+      "threshold": 0.4179616868495941
+    }
+  },
+  "model_hashes": {
+    "logistic__terrain__2026": "1368cf7b73be991fb84cfa3b2e336e461cdb3eefe1ba3ac87c7b7370f27ac895",
+    "random_forest__terrain__2026": "7e9f08760dbac6e5b46d308032102e4cdb1d521f8fa6c820ba155f28e7d52314",
+    "random_forest__terrain__2027": "83c9391a7f4d3611a3c135aca99c95d6b2620557884e87329c7301fbf3be2d9a",
+    "random_forest__terrain__2028": "e250744704aec4bbed5dcba8c80693e1993448dfcf67fcb7f3b41d65d38c9aac",
+    "mlp__terrain__2026": "1502fddbc2454a51c60582900ca32edf7bb8573c146638e7dc29719d74231b31",
+    "mlp__terrain__2027": "5534c4b18b95a51dabd9ace06da1efddfc77cd614374ee6d31923d8cdbe968ec",
+    "mlp__terrain__2028": "17e2bb90643b0b7342c066150e2b62e375f5fb89c4d13e15c5a86f76a0e88092",
+    "gcn__terrain__2026": "1329ad5da894b87193f073daa835de845060c5fc2e7942fd11c7e195562a96b7",
+    "gcn__terrain__2027": "479481c17339c4551e0e54a3ecca8ee29f276cacb7e429e4ba1153f7420c6249",
+    "gcn__terrain__2028": "22430a765d8d4c34e56d356de9c94aecdbc8556b601c255cc9cc46d11b252040",
+    "logistic__terrain_availability__2026": "afb52de7c39cefe6bbacadf78902e64e0aa3d87565895ab6e59b10a96d9960b5",
+    "random_forest__terrain_availability__2026": "3d8ddff4cf81f6e3e9c7f97daba663b03a8155b085f4d824dac1a5dec958b933",
+    "random_forest__terrain_availability__2027": "ab9f396f0ab0c7d6bea65c41571623efb227333f03a3b82013b4a011f50be0c0",
+    "random_forest__terrain_availability__2028": "edeac8a32723f5a51a4c100541c49cb86b102bf2d556ae52d19bfde99afd5e2f",
+    "mlp__terrain_availability__2026": "e0b148907d127bce23de9c4dc65afef39ccd6c41581c2deabdc96201db877a3b",
+    "mlp__terrain_availability__2027": "869d6c070ed1e2c510ada57e39eea8bb58218ed235e199eeeb960d8b8a2ceae6",
+    "mlp__terrain_availability__2028": "eb878b0506a38e5243ac9c5a5e748929c853f9d97627da6e6646c7ab2c8a9645",
+    "gcn__terrain_availability__2026": "0e15ff9a581f25f4bc41c724e74cd7f06427c1834c67b20c76c2a06c669f812f",
+    "gcn__terrain_availability__2027": "1669f25195466ea55b859eb303f4afc9e30a348d0fa9a429d78e0d5151e63ea8",
+    "gcn__terrain_availability__2028": "1f93a5f2dd553e0cf3a933ac91bc05c848c2d58babc517f3a00332f447f2cd49",
+    "logistic__terrain_insar__2026": "f5d9e92cf1f25ee043a20761b7e02169fa0f8e08ab48a55f24ce77023b35a2fa",
+    "random_forest__terrain_insar__2026": "64deafe8d5a3a01ba5e5acd19c821bfe417bd1231ea7d48002ff8ac840e434e3",
+    "random_forest__terrain_insar__2027": "6215ab80be4ad33922169c77812ca62dd9d197990cf2809c8a87fd1fc9433480",
+    "random_forest__terrain_insar__2028": "9e90b02b2d582e994f998bd6c5bd1c7a7124ff59e7de0a72cd2343a85e3bb0ec",
+    "mlp__terrain_insar__2026": "d6d79b1bab76d783fa6a05f4a4efd9e677d7c8bebc728b6488249e4799bafb5b",
+    "mlp__terrain_insar__2027": "438a89434aec637d3951e5d1924523682ae3b9c9353e7f9d424c30abecb7bdb9",
+    "mlp__terrain_insar__2028": "01579b2ea989e1ca52eae7376469241f254f7dbffc9fc7d2c31d892b4292d109",
+    "gcn__terrain_insar__2026": "5c01d7bd18a07f2f64652fc3c9049db25e058374664d8de50a926430519cde8b",
+    "gcn__terrain_insar__2027": "cd725fce8ad43b8c635eaa083908b008002d3f819dea95dbfc1ee3bf995ccedd",
+    "gcn__terrain_insar__2028": "0e27dbaf010c032e578ec790b82d1843dca8249d6339eed64720c65bd499c510"
+  },
+  "test_evaluated": false
+}

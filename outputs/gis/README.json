@@ -1,0 +1,17 @@
+{
+  "selected_model": "random_forest__terrain_insar",
+  "validation_threshold": 0.3798831217195551,
+  "cells": 6473,
+  "test_cells": 1353,
+  "road_ways_downloaded": null,
+  "road_cell_intersections": null,
+  "heldout_road_length_km": null,
+  "heldout_candidate_road_length_km": null,
+  "warnings": [
+    "Road length is mapped way geometry, potentially separate carriageways; not unique physical route length.",
+    "Scores rank mapped ground-failure association, not structural damage, subsidence magnitude or route passability.",
+    "White/nodata areas are unknown. Train and validation predictions must not be reported as held-out performance.",
+    "Historical OSM mapping is incomplete. \u00a9 OpenStreetMap contributors, ODbL 1.0."
+  ],
+  "road_data_status": "unavailable: public endpoints failed; no road exposure result"
+}

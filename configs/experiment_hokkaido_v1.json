@@ -1,0 +1,16 @@
+{
+  "cohort": "data/processed/hokkaido_v1",
+  "output": "outputs/hokkaido_experiment_v1",
+  "feature_groups": ["terrain", "terrain_availability", "terrain_insar"],
+  "models": ["logistic", "random_forest", "mlp", "gcn"],
+  "seeds": [2026, 2027, 2028],
+  "logistic": {"C": 1.0, "max_iter": 1000, "class_weight": "balanced"},
+  "random_forest": {"n_estimators": 300, "max_depth": 12, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced_subsample", "n_jobs": 2},
+  "neural": {"hidden": 32, "dropout": 0.2, "learning_rate": 0.003, "weight_decay": 0.001, "max_epochs": 200, "patience": 25, "minimum_improvement": 0.0001, "threads": 2},
+  "selection_metric": "mean validation average precision across predeclared seeds",
+  "threshold": "maximize validation F1; ties select higher threshold",
+  "test_policy": "Evaluate all predeclared comparisons once after locking validation selections; no subsequent tuning",
+  "primary_comparisons": ["terrain_insar versus terrain_availability isolates measured InSAR beyond availability", "gcn versus mlp with identical features isolates graph aggregation"],
+  "bootstrap": {"replicates": 1000, "unit": "held-out spatial block", "seed": 20261201},
+  "notes": ["No geographic coordinates, label density, LiDAR label method or source existence attributes as predictors", "No hyperparameter sweep", "Three seeds for neural and RF stability; logistic is deterministic and run once", "Scores are not calibrated operational probabilities"]
+}

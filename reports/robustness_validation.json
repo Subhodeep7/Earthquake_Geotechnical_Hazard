@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "alternative_development_cells": 5120,
+  "alternative_models_verified": 3,
+  "test_cells_used": 0,
+  "train_only_transforms_verified": true,
+  "external_inventory_meshes": 80541,
+  "external_inventory_positive": 1268,
+  "external_model_performance_evaluated": false,
+  "external_protocol_metadata_gate_passed": false
+}

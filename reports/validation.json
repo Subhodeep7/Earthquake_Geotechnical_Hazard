@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "Geometry validity and nonempty exports",
+    "Unique exact building geometry hashes",
+    "Artifact counts match audit reports",
+    "Independent infrastructure/domain intersection recount",
+    "Downloaded source SHA-256 verification"
+  ],
+  "not_verified": [
+    "Image pixel alignment",
+    "Regional label completeness",
+    "Radar sign conventions",
+    "Building identity across clipped tiles",
+    "Model performance"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "Exploratory mechanism diagnostic; no model selection or test scoring",
+  "seed": 20261202,
+  "permutations": 1000,
+  "null": "Permute training labels within each original 5 km block, preserving block prevalence and graph topology",
+  "graph_summary_partitions": ["train", "validation"],
+  "validation_slices": "Nodes with at least one oppositely labelled neighbour versus nodes with neighbours all sharing their label; isolated nodes separate",
+  "policy": "Labels define diagnostic slices only, never predictors. Permutation bands are descriptive: within-block exchangeability is not guaranteed. No causal attribution of GNN errors to smoothing."
+}

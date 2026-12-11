@@ -1,0 +1,29 @@
+MANUSCRIPT REVIEW DRAFT — 2 December 2026
+
+This is the first complete conference-paper draft, not a submission-ready file.
+The original experiment and test set remain frozen. No external-event result
+is implied. Exploratory analyses are separated from primary results.
+
+Required before submission:
+1. Confirm author names/order, affiliations, corresponding email and ORCIDs.
+2. Supply the actual IYGEC template, page limit and submission-stage instructions.
+   The current A4 layout is provisional and does not claim template compliance.
+3. Confirm funding, acknowledgments, conflicts and author contributions.
+4. Verify the translated Japanese book-chapter title and pagination.
+5. Review AI-assistance disclosure against the current publisher/venue policy.
+6. Resolve source datum/zero encoding if possible; otherwise retain limitations.
+7. Obtain human technical review of methods, interpretation and all citations.
+8. Choose a permitted data/code sharing route; no public repository is claimed.
+9. Finalise figures for the actual print width and grayscale requirements.
+10. Remove all bracketed author-confirmation fields only after real answers.
+
+Files:
+paper_draft.docx — editable prose and tables, embedded figures and alt text
+paper_draft.txt — plain-text review copy generated from the same builder
+figure_alt_text.json — figure captions and alternative text
+
+The standard LibreOffice renderer was unavailable. Installed Microsoft Word
+was used to export the DOCX for visual QA. Rendered PDFs/images in tmp are
+internal verification artifacts, not a final conference submission PDF.
+
+Builder: scripts/build_manuscript.py (bundled Python with python-docx)

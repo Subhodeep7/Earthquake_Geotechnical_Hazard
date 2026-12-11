@@ -1,0 +1,6 @@
+.deps/
+__pycache__/
+data/raw/
+data/processed/
+data/catalogs/
+*.pyc

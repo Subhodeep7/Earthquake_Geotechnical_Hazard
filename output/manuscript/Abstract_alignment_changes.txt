@@ -1,0 +1,66 @@
+Source: the specifically requested Mitra_InSAR_Graph_Draft.docx, not the separately edited LNCS version. Existing XML patched in place and saved as a new package.
+
+1. Replaced main title with the requested geotechnical ground-failure title; retained subtitle.
+
+2. Updated running title to InSAR and Graph Learning for Geotechnical Hazards; retained header formatting, author running head and page fields.
+
+3. Updated document-properties title to the new main title plus subtitle; all other properties retained.
+
+4. Replaced keywords with the seven requested Title Case, comma-separated terms and final period. Earthquake Damage Assessment is not used.
+
+5. Added the 58-word scope paragraph after the first Introduction paragraph (text below). GNNs is defined there; GCN is identified as a type of GNN.
+
+6. Added (GCN) after graph convolutional network in the abstract at its first occurrence. This is the only abstract change; numbers and claims are unchanged. The Methods definition remains for readers entering the main text.
+
+7. Changed a graph network to a graph neural network in the Introduction model-class discussion. Specific GCN mentions and findings are retained.
+
+8. Added one Introduction paragraph describing GIS-ready score maps and road-exposure overlay with Fig. 1/Fig. 3 citations and an explicit damage/passability exclusion.
+
+9. Appended exactly two future-work sentences to Conclusions, covering infrastructure-aware graphs, other regions including conditional Kumamoto evaluation, and conditional field-inspection planning.
+
+10. Preserved all Section 6 XML, every existing number, all tables/figures/captions, styles, footers, page geometry, references and all other paragraphs. No earlier formatting revision was silently merged.
+
+EXACT EDITS:
+
+BEFORE: Observed InSAR and Spatial Graph Learning for Earthquake Induced Ground Failure Mapping
+AFTER: Observed InSAR and Spatial Graph Learning for Earthquake-Induced Geotechnical Ground-Failure Mapping
+
+BEFORE: Keywords: earthquake-induced landslides; InSAR; graph convolution; spatial evaluation; radar availability; infrastructure exposure
+AFTER: Keywords: Earthquake-Induced Landslides, Geotechnical Hazards, InSAR, Graph Neural Networks, Spatial Evaluation, GIS, Remote Sensing.
+
+BEFORE: Abstract. Post-earthquake ground-failure mapping can support inspection planning where field access is limited, but the added value of radar deformation and spatial graph learning requires controlled evaluation. We examine the 2018 Hokkaido Eastern Iburi earthquake using three published ALOS-2 line-of-sight displacement products, terrain and land cover on approximately 250 m inventory meshes. After quality exclusions and geographic buffering, 6,473 cells form a terrain graph. Logistic regression, Random Forest, a multilayer perceptron and a graph convolutional network are compared with terrain-only, radar-availability and full-radar predictors. Selection uses spatial validation blocks; 1,353 cells in seven separate test blocks are evaluated after the experiment is locked. The selected Random Forest achieves average precision of 0.887, compared with 0.652 for terrain alone and 0.871 with radar availability. Full-feature graph and non-graph neural models achieve 0.852 and 0.850, respectively. Paired block intervals include zero for both the graph advantage and the incremental Random Forest benefit from displacement summaries beyond availability. Historical roads illustrate downstream exposure screening without inferring observed infrastructure damage. The study provides a reproducible retrospective benchmark and demonstrates why missingness controls, spatial uncertainty and explicit data assumptions are necessary when interpreting apparent gains from InSAR-based learning.
+AFTER: Abstract. Post-earthquake ground-failure mapping can support inspection planning where field access is limited, but the added value of radar deformation and spatial graph learning requires controlled evaluation. We examine the 2018 Hokkaido Eastern Iburi earthquake using three published ALOS-2 line-of-sight displacement products, terrain and land cover on approximately 250 m inventory meshes. After quality exclusions and geographic buffering, 6,473 cells form a terrain graph. Logistic regression, Random Forest, a multilayer perceptron and a graph convolutional network (GCN) are compared with terrain-only, radar-availability and full-radar predictors. Selection uses spatial validation blocks; 1,353 cells in seven separate test blocks are evaluated after the experiment is locked. The selected Random Forest achieves average precision of 0.887, compared with 0.652 for terrain alone and 0.871 with radar availability. Full-feature graph and non-graph neural models achieve 0.852 and 0.850, respectively. Paired block intervals include zero for both the graph advantage and the incremental Random Forest benefit from displacement summaries beyond availability. Historical roads illustrate downstream exposure screening without inferring observed infrastructure damage. The study provides a reproducible retrospective benchmark and demonstrates why missingness controls, spatial uncertainty and explicit data assumptions are necessary when interpreting apparent gains from InSAR-based learning.
+
+BEFORE: For the Hokkaido earthquake, Aimaiti et al. (2019) investigated PALSAR-2 landslide mapping, and Jung and Yun (2020) compared coherent and incoherent detection methods, including difficulties in low-coherence terrain. Sakai et al. (2022) examined relationships between SAR-derived displacement, topography and coseismic landslides. Graph learning with InSAR is also established: Kuang et al. (2022) combined spatial aggregation and temporal attention for displacement forecasting. Consequently, combining InSAR and a graph network is not by itself a new contribution.
+AFTER: For the Hokkaido earthquake, Aimaiti et al. (2019) investigated PALSAR-2 landslide mapping, and Jung and Yun (2020) compared coherent and incoherent detection methods, including difficulties in low-coherence terrain. Sakai et al. (2022) examined relationships between SAR-derived displacement, topography and coseismic landslides. Graph learning with InSAR is also established: Kuang et al. (2022) combined spatial aggregation and temporal attention for displacement forecasting. Consequently, combining InSAR and a graph neural network is not by itself a new contribution.
+
+BEFORE: Observed radar products support a reproducible retrospective ground-failure mapping workflow, but controlled comparisons substantially qualify the interpretation of their gains. Random Forest is the selected model; the GCN does not show a reliable advantage over the matched MLP. Radar availability explains much of the RF improvement over terrain, while displacement values provide only a small and uncertain additional held-out gain. Explicit missingness controls, spatial uncertainty and transparent negative findings are therefore central to assessing the framework. Historical roads demonstrate exposure screening, with operational use requiring independent-event evaluation, source clarification and infrastructure-specific evidence.
+AFTER: Observed radar products support a reproducible retrospective ground-failure mapping workflow, but controlled comparisons substantially qualify the interpretation of their gains. Random Forest is the selected model; the GCN does not show a reliable advantage over the matched MLP. Radar availability explains much of the RF improvement over terrain, while displacement values provide only a small and uncertain additional held-out gain. Explicit missingness controls, spatial uncertainty and transparent negative findings are therefore central to assessing the framework. Historical roads demonstrate exposure screening, with operational use requiring independent-event evaluation, source clarification and infrastructure-specific evidence. Future work could investigate an infrastructure-aware graph and evaluation in other earthquake-prone regions, including the Kumamoto candidate once its data requirements are met. Use for field-inspection planning would require independent-event evaluation, source clarification and infrastructure-specific evidence before operational suitability could be assessed.
+
+INSERTED INTRODUCTION PARAGRAPH: The broader aim is post-earthquake geotechnical hazard mapping using InSAR and graph neural networks (GNNs). This study narrows that aim to one measurable hazard: landslide-type ground failure after the 2018 Hokkaido earthquake, for which labelled inventory data are available. The tested graph convolutional network is one type of GNN. Subsidence, liquefaction and infrastructure damage are outside the scope.
+
+INSERTED INTRODUCTION PARAGRAPH: The GIS-ready outputs are the held-out ground-failure score maps (Fig. 1) and the road-exposure overlay (Fig. 3). These outputs represent evaluated terrain-cell scores and intersected road exposure, not observed infrastructure damage or route passability.
+
+Cannot be aligned honestly
+
+- Demonstrated subsidence, liquefaction or infrastructure-damage mapping: no corresponding validated targets/results.
+
+- Infrastructure nodes or terrain-infrastructure relational learning: tested nodes are terrain inventory meshes; roads are a downstream overlay.
+
+- GNN superiority: comparisons do not establish superiority; RF is selected.
+
+- Scalable or rapid-response operation: no scalability/latency or operational deployment evaluation.
+
+- Access-route planning or passability: no routing or road-passability validation.
+
+- Demonstrated cross-event transfer, including Kumamoto: external eligibility remains unmet; no external performance reported.
+
+- Validated inspection-priority decisions or recovery outcomes: exposure screening is illustrative; operational use requires further evidence.
+
+- Independent raw-SAR InSAR processing: the study uses published processed displacement products; it does not reprocess raw satellite data.
+
+VERIFICATION: ZIP integrity, XML syntax, internal relationships and content-preservation checks passed. PDF: 10 pages, all visually inspected.
+No clipping or overlapping text; revised running title fits.
+Table 1 flows across pages 2 and 3 with its header repeated; table XML is unchanged.
+Fig. 3 moves to page 8, leaving about 30 mm unused at the bottom of page 7.
+All source styles, fonts, margins and figure sizes are preserved.
